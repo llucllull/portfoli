@@ -15,9 +15,12 @@ const projectsData = readJson("pages/projects.json");
 
 const langs = langsData.languages.map(l => l.code);
 const projectsItems = projectsData.body[0].props.items;
-const projects = projectsItems.map(p => 
-  p.title.en.toLowerCase().replace(/\s+/g, '-')
-);
+// El slug sale del enlace del listado (`projects/<slug>`), que es el mismo nombre
+// que el JSON del proyecto. Si no hay enlace, se deriva del título en inglés.
+const projects = projectsItems.map(p => {
+  const page = p.buttons?.find(b => b.page?.startsWith('projects/'))?.page;
+  return page ? page.slice('projects/'.length) : p.title.en.toLowerCase().replace(/\s+/g, '-');
+});
 
 const routes = ["/"];
 

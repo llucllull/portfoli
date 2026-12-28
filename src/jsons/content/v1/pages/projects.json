@@ -79,9 +79,9 @@
               "en": "Lluc Llull"
             },
             "description": {
-              "es": "Mi portfolio, y también mi banco de pruebas. Angular 22, contenido en JSON, SSG en tres idiomas y despliegue en Vercel con los assets en Cloudflare R2. Una web que se compone desde los datos y no desde páginas sueltas.",
-              "ca": "El meu portfoli, i també el meu banc de proves. Angular 22, contingut en JSON, SSG en tres idiomes i desplegament a Vercel amb els assets a Cloudflare R2. Una web que es compon des de les dades i no des de pàgines soltes.",
-              "en": "My portfolio, and my testing ground too. Angular 22, JSON-driven content, SSG in three languages and deployment on Vercel with assets on Cloudflare R2. A site composed from data rather than separate pages."
+              "es": "Mi portfolio, y también mi banco de pruebas. Angular 22, contenido en JSON y SSG en tres idiomas, desplegado en Vercel con el contenido en Cloudflare R2 y las imágenes en Cloudinary. Una web que se compone desde los datos y no desde páginas sueltas.",
+              "ca": "El meu portfoli, i també el meu banc de proves. Angular 22, contingut en JSON i SSG en tres idiomes, desplegat a Vercel amb el contingut a Cloudflare R2 i les imatges a Cloudinary. Una web que es compon des de les dades i no des de pàgines soltes.",
+              "en": "My portfolio, and my testing ground too. Angular 22, JSON-driven content and SSG in three languages, deployed on Vercel with content on Cloudflare R2 and images on Cloudinary. A site composed from data rather than separate pages."
             },
             "tags": [
               "Angular 22",
@@ -90,13 +90,14 @@
               "i18n ES/CA/EN",
               "SSG (prerender)",
               "Vercel + Cloudflare R2",
+              "Cloudinary",
               "Vitest"
             ],
             "multimedia": {
               "image": {
-                "alt": "Portada del portfolio de Lluc Llull",
-                "src": "/images/projects/portfoli/projects-portfoli.png",
-                "public_id": "projects-portfoli_ecool2"
+                "alt": "El portfolio de Lluc Llull en escritorio y en móvil",
+                "src": "/images/projects/portfoli/projects-portfoli-11-listing.webp",
+                "public_id": "projects-portfoli-11-listing_bveu5g"
               }
             },
             "buttons": [
@@ -120,9 +121,9 @@
               "en": "UI Kit"
             },
             "description": {
-              "es": "Una librería Angular publicada en npm con 35 componentes y 16 entry points. Nació para dejar de repetir cabeceras, footers y formularios en cada proyecto. Incluye Storybook, tests en Vitest y publicación automática desde GitHub Actions.",
-              "ca": "Una llibreria Angular publicada a npm amb 35 components i 16 entry points. Va néixer per deixar de repetir capçaleres, footers i formularis a cada projecte. Inclou Storybook, tests amb Vitest i publicació automàtica des de GitHub Actions.",
-              "en": "An Angular library published on npm with 35 components and 16 entry points. It started as a way to stop rebuilding headers, footers and forms on every project. It includes Storybook, Vitest tests and automated publishing from GitHub Actions."
+              "es": "Una librería Angular publicada en npm con 35 componentes y 16 entry points. Nació para dejar de repetir cabeceras, footers y formularios en cada proyecto. Todo está documentado en Storybook, con 326 tests en Vitest y publicación automática desde GitHub Actions.",
+              "ca": "Una llibreria Angular publicada a npm amb 35 components i 16 entry points. Va néixer per deixar de repetir capçaleres, footers i formularis a cada projecte. Tot està documentat a Storybook, amb 326 tests amb Vitest i publicació automàtica des de GitHub Actions.",
+              "en": "An Angular library published on npm with 35 components and 16 entry points. It started as a way to stop rebuilding headers, footers and forms on every project. Everything is documented in Storybook, with 326 Vitest tests and automated publishing from GitHub Actions."
             },
             "tags": [
               "Angular 22",
@@ -135,9 +136,9 @@
             ],
             "multimedia": {
               "image": {
-                "alt": "Portada del UI Kit de Lluc Llull",
-                "src": "/images/projects/ui-kit/projects-ui-kit.png",
-                "public_id": "projects-ui-kit_wzefb6"
+                "alt": "Storybook del UI Kit en escritorio y en móvil",
+                "src": "/images/projects/ui-kit/projects-ui-kit-11-listing.webp",
+                "public_id": "projects-ui-kit-11-listing_ulc3b9"
               }
             },
             "buttons": [
@@ -149,6 +150,48 @@
                   "es": "ui kit",
                   "ca": "ui kit",
                   "en": "ui kit"
+                },
+                "link_type": "internal"
+              }
+            ]
+          },
+          {
+            "title": {
+              "es": "CE Cardassar",
+              "ca": "CE Cardassar",
+              "en": "CE Cardassar"
+            },
+            "description": {
+              "es": "La web del Club Esportiu Cardassar: Astro en tres idiomas, contenidos editables con Pages CMS y resultados que se actualizan solos desde Once de Oro y la FFIB. Detrás, un área privada donde el club genera facturas, cuotas y hojas de cobro en PDF.",
+              "ca": "La web del Club Esportiu Cardassar: Astro en tres idiomes, continguts editables amb Pages CMS i resultats que s'actualitzen sols des d'Once de Oro i la FFIB. Darrere, una àrea privada on el club genera factures, quotes i fulls de cobrament en PDF.",
+              "en": "The Club Esportiu Cardassar website: Astro in three languages, content editable with Pages CMS and results that update themselves from Once de Oro and the FFIB. Behind it, a private area where the club generates invoices, fees and payment sheets as PDFs."
+            },
+            "tags": [
+              "Astro 7",
+              "TypeScript",
+              "SSG + Vercel Functions",
+              "i18n CA/ES/EN",
+              "Pages CMS",
+              "GitHub Actions",
+              "Postgres + Better Auth",
+              "PDF (pdfmake)"
+            ],
+            "multimedia": {
+              "image": {
+                "alt": "La web del CE Cardassar en escritorio y móvil",
+                "src": "/images/projects/cardassar/projects-cardassar-15-listing.webp",
+                "public_id": "projects-cardassar-15-listing_oex95m"
+              }
+            },
+            "buttons": [
+              {
+                "page": "projects/cardassar",
+                "url": "",
+                "icon": "",
+                "label": {
+                  "es": "ce cardassar",
+                  "ca": "ce cardassar",
+                  "en": "ce cardassar"
                 },
                 "link_type": "internal"
               }

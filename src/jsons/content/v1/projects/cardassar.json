@@ -1,0 +1,305 @@
+{
+  "template": "project-detail",
+  "seo": {
+    "title": {
+      "es": "CE Cardassar | Web del club con resultados automáticos y área privada",
+      "ca": "CE Cardassar | Web del club amb resultats automàtics i àrea privada",
+      "en": "CE Cardassar | Club website with automated results and a private area"
+    },
+    "description": {
+      "es": "La web del CE Cardassar: Astro 7 en tres idiomas, clasificaciones y resultados que se actualizan solos y un área privada que genera facturas, cuotas y hojas de cobro en PDF.",
+      "ca": "La web del CE Cardassar: Astro 7 en tres idiomes, classificacions i resultats que s'actualitzen sols i una àrea privada que genera factures, quotes i fulls de cobrament en PDF.",
+      "en": "The CE Cardassar website: Astro 7 in three languages, standings and results that update themselves, and a private area that generates invoices, fees and payment sheets as PDFs."
+    }
+  },
+  "body": [
+    {
+      "component": "hero-section",
+      "props": {
+        "texts": {
+          "pretitle": {
+            "es": "",
+            "ca": "",
+            "en": ""
+          },
+          "title": {
+            "es": "CE Cardassar",
+            "ca": "CE Cardassar",
+            "en": "CE Cardassar"
+          },
+          "subtitle": {
+            "es": "",
+            "ca": "",
+            "en": ""
+          },
+          "text": {
+            "es": "La web del Club Esportiu Cardassar, en Sant Llorenç des Cardassar. Resultados que se actualizan solos, la historia del club en tres idiomas y, detrás, un área privada donde el club genera sus facturas, cuotas y hojas de cobro.",
+            "ca": "La web del Club Esportiu Cardassar, a Sant Llorenç des Cardassar. Resultats que s'actualitzen sols, la història del club en tres idiomes i, darrere, una àrea privada on el club genera les seves factures, quotes i fulls de cobrament.",
+            "en": "The website of Club Esportiu Cardassar, in Sant Llorenç des Cardassar. Results that update themselves, the club's history in three languages and, behind it all, a private area where the club generates its invoices, fees and payment sheets."
+          },
+          "highlight": {
+            "es": "",
+            "ca": "",
+            "en": ""
+          }
+        },
+        "buttons": [],
+        "variant": "image",
+        "multimedia": {
+          "image": {
+            "alt": "Portada de la web del CE Cardassar con el campo municipal",
+            "src": "/images/projects/cardassar/projects-cardassar-01-hero.webp",
+            "public_id": "projects-cardassar-01-hero_fju5yf"
+          }
+        }
+      }
+    },
+    {
+      "component": "split-showcase",
+      "props": {
+        "texts": {
+          "title": {
+            "es": "CE Cardassar: la web del club y su despacho",
+            "ca": "CE Cardassar: la web del club i el seu despatx",
+            "en": "CE Cardassar: the club's website and its back office"
+          },
+          "subtitle": {
+            "es": "Una web estática por fuera y una pequeña aplicación por dentro.",
+            "ca": "Una web estàtica per fora i una petita aplicació per dins.",
+            "en": "A static site on the outside, a small application on the inside."
+          },
+          "description": {
+            "es": "La parte pública está prerenderizada con Astro: fútbol (primer equipo, filial y fútbol base), noticias, historia, patrocinadores y contacto, en catalán, castellano e inglés. El club edita sus contenidos con Pages CMS sin tocar código. Solo el área privada se ejecuta en servidor, así que la web sigue siendo rápida y barata de mantener.",
+            "ca": "La part pública està prerenderitzada amb Astro: futbol (primer equip, filial i futbol base), notícies, història, patrocinadors i contacte, en català, castellà i anglès. El club edita els seus continguts amb Pages CMS sense tocar codi. Només l'àrea privada s'executa al servidor, així que la web continua sent ràpida i barata de mantenir.",
+            "en": "The public side is prerendered with Astro: football (first team, reserve team and youth teams), news, history, sponsors and contact, in Catalan, Spanish and English. The club edits its content with Pages CMS without touching code. Only the private area runs on the server, so the site stays fast and cheap to maintain."
+          }
+        },
+        "meta": [
+          {
+            "label": {
+              "es": "Categoría",
+              "ca": "Categoria",
+              "en": "Category"
+            },
+            "value": "Web de club deportivo + área privada de gestión"
+          },
+          {
+            "label": {
+              "es": "Tecnologías",
+              "ca": "Tecnologies",
+              "en": "Techstack"
+            },
+            "value": "Astro 7 | TypeScript | Tailwind CSS 4 | SSG + funciones en Vercel | Pages CMS | i18n CA/ES/EN | Postgres (Neon) | Better Auth | pdfmake | Cloudflare R2 | GitHub Actions"
+          },
+          {
+            "label": {
+              "es": "Cliente",
+              "ca": "Client",
+              "en": "Client"
+            },
+            "value": "Club Esportiu Cardassar"
+          },
+          {
+            "label": {
+              "es": "Año",
+              "ca": "Any",
+              "en": "Year"
+            },
+            "value": "2026"
+          }
+        ],
+        "buttons": [
+          {
+            "label": {
+              "es": "ver sitio web",
+              "ca": "veure lloc web",
+              "en": "view live site"
+            },
+            "icon": "arrow-right",
+            "url": "https://cardassar-web.vercel.app",
+            "link_type": "external"
+          }
+        ]
+      }
+    },
+    {
+      "component": "asymmetric-media",
+      "props": {
+        "direction": "left",
+        "multimedia": {
+          "images": [
+            {
+              "alt": "Portada y clasificación de la web del club en móvil",
+              "src": "/images/projects/cardassar/projects-cardassar-02-mobile.webp",
+              "public_id": "projects-cardassar-03-mobile_n5azmq"
+            },
+            {
+              "alt": "Clasificación de Tercera Federación con el CE Cardassar destacado",
+              "src": "/images/projects/cardassar/projects-cardassar-03-standings.webp",
+              "public_id": "projects-cardassar-02-standings_vuzw3h"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "component": "media-intro",
+      "props": {
+        "texts": {
+          "highlightedText": {
+            "es": "Nadie tiene que pasar los resultados a mano.",
+            "ca": "Ningú no ha de passar els resultats a mà.",
+            "en": "Nobody has to copy results by hand."
+          },
+          "secondaryText": {
+            "es": "La clasificación, el calendario y los resultados del primer equipo salen de Once de Oro; los del filial, de la FFIB, incluidas las estadísticas calculadas desde las actas. Un workflow de GitHub Actions los consulta varias veces al día, los valida y, si algo no cuadra, conserva el último dato correcto en lugar de publicar uno roto. Cuando hay cambios, hace commit del JSON y Vercel vuelve a desplegar la web.",
+            "ca": "La classificació, el calendari i els resultats del primer equip surten d'Once de Oro; els del filial, de la FFIB, incloses les estadístiques calculades a partir de les actes. Un workflow de GitHub Actions els consulta diverses vegades al dia, els valida i, si alguna cosa no quadra, conserva l'última dada correcta en lloc de publicar-ne una d'errònia. Quan hi ha canvis, fa commit del JSON i Vercel torna a desplegar la web.",
+            "en": "First-team standings, fixtures and results come from Once de Oro; the reserve team's come from the FFIB, including player stats calculated from the match reports. A GitHub Actions workflow checks them several times a day, validates them and, if something doesn't add up, keeps the last correct data instead of publishing broken numbers. When something changes, it commits the JSON and Vercel redeploys the site."
+          }
+        },
+        "multimedia": {
+          "image": {
+            "alt": "Flujo de datos deportivos: Once de Oro y FFIB, script de actualización, GitHub Actions y Astro",
+            "src": "/images/projects/cardassar/projects-cardassar-04-data-pipeline.webp",
+            "public_id": "projects-cardassar-04-data-pipeline_czdxmo"
+          }
+        }
+      }
+    },
+    {
+      "component": "columns-media-stacked",
+      "props": {
+        "texts": {
+          "leftColumn": {
+            "es": "El contenido editorial vive en archivos del repositorio y se edita con Pages CMS: noticias, patrocinadores, la historia (cronología, escudos, colores, himno y galería), documentos, plantillas y fútbol base. Cada registro guarda sus tres idiomas en un mismo archivo y, si falta una traducción, ese idioma no lo publica: nunca se muestra texto catalán como si fuera traducido.",
+            "ca": "El contingut editorial viu en fitxers del repositori i s'edita amb Pages CMS: notícies, patrocinadors, la història (cronologia, escuts, colors, himne i galeria), documents, plantilles i futbol base. Cada registre guarda els seus tres idiomes en un mateix fitxer i, si falta una traducció, aquest idioma no el publica: mai no es mostra text català com si fos traduït.",
+            "en": "Editorial content lives in files in the repository and is edited with Pages CMS: news, sponsors, history (timeline, crests, colours, anthem and gallery), documents, squads and youth teams. Each record keeps its three languages in one file and, if a translation is missing, that language doesn't publish it: Catalan text is never shown as if it were translated."
+          },
+          "rightColumn": {
+            "es": "El build genera unas 210 URL estáticas con su sitemap, un buscador propio y redirecciones para las rutas antiguas. El diseño parte de los colores del club, amarillo y negro, con la tipografía Anton para los titulares y Satoshi para el texto. La web es mobile first: la clasificación se convierte en tarjetas y el calendario sigue siendo legible en una pantalla pequeña.",
+            "ca": "El build genera unes 210 URL estàtiques amb el seu sitemap, un cercador propi i redireccions per a les rutes antigues. El disseny parteix dels colors del club, groc i negre, amb la tipografia Anton per als titulars i Satoshi per al text. La web és mobile first: la classificació es converteix en targetes i el calendari continua sent llegible en una pantalla petita.",
+            "en": "The build generates around 210 static URLs with their sitemap, a built-in search and redirects for old routes. The design starts from the club's colours, yellow and black, with Anton for headlines and Satoshi for body text. The site is mobile first: the standings turn into cards and the fixtures stay readable on a small screen."
+          }
+        },
+        "multimedia": {
+          "image": {
+            "alt": "Calendario y resultados por jornada del primer equipo en escritorio y móvil",
+            "src": "/images/projects/cardassar/projects-cardassar-05-fixtures.webp",
+            "public_id": "projects-cardassar-05-fixtures_vuqowu"
+          }
+        }
+      }
+    },
+    {
+      "component": "mosaic-grid",
+      "props": {
+        "texts": {
+          "editorialText": {
+            "es": "La web de un club de pueblo no necesita parecer pequeña. Necesita que el resultado del domingo esté ahí el domingo.",
+            "ca": "La web d'un club de poble no ha de semblar petita. Ha de tenir el resultat de diumenge penjat diumenge.",
+            "en": "A village club's website doesn't need to look small. It needs Sunday's result to be there on Sunday."
+          }
+        },
+        "multimedia": {
+          "images": [
+            {
+              "alt": "Próximos partidos del primer equipo en la portada",
+              "src": "/images/projects/cardassar/projects-cardassar-06-mosaic-matches.webp",
+              "public_id": "projects-cardassar-06-mosaic-matches_xwaiqo"
+            },
+            {
+              "alt": "Evolución de los escudos del club",
+              "src": "/images/projects/cardassar/projects-cardassar-07-mosaic-crests.webp",
+              "public_id": "projects-cardassar-07-mosaic-crests_xtgs2b"
+            },
+            {
+              "alt": "Línea temporal de la historia del CE Cardassar",
+              "src": "/images/projects/cardassar/projects-cardassar-08-mosaic-timeline.webp",
+              "public_id": "projects-cardassar-08-mosaic-timeline_uzo2mk"
+            },
+            {
+              "alt": "Página de patrocinadores del club",
+              "src": "/images/projects/cardassar/projects-cardassar-09-mosaic-sponsors.webp",
+              "public_id": "projects-cardassar-09-mosaic-sponsors_agxqu3"
+            },
+            {
+              "alt": "Página de contacto con el mapa del campo municipal",
+              "src": "/images/projects/cardassar/projects-cardassar-10-mosaic-contact.webp",
+              "public_id": "projects-cardassar-10-mosaic-contact_gjrlpz"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "component": "media-intro",
+      "props": {
+        "direction": "left",
+        "texts": {
+          "highlightedText": {
+            "es": "Detrás de la web, el despacho del club.",
+            "ca": "Darrere la web, el despatx del club.",
+            "en": "Behind the website, the club's back office."
+          },
+          "secondaryText": {
+            "es": "El club hacía sus facturas, cartas de donativo, avisos de cuotas y hojas de firma a mano. Ahora lo hace desde un área privada en /gestio: elige el tipo de documento, rellena los campos y obtiene el PDF con el formato del club. Es la única parte que se ejecuta en servidor (funciones de Vercel, Postgres en Neon y Better Auth) y los PDF se guardan en un bucket privado de Cloudflare R2. La web pública no cambia: sigue siendo estática.",
+            "ca": "El club feia les factures, les cartes de donatiu, els avisos de quotes i els fulls de signatura a mà. Ara ho fa des d'una àrea privada a /gestio: tria el tipus de document, omple els camps i obté el PDF amb el format del club. És l'única part que s'executa al servidor (funcions de Vercel, Postgres a Neon i Better Auth) i els PDF es guarden en un bucket privat de Cloudflare R2. La web pública no canvia: continua sent estàtica.",
+            "en": "The club used to make its invoices, donation letters, fee notices and signature sheets by hand. Now it does it from a private area at /gestio: pick the document type, fill in the fields and get the PDF in the club's format. It's the only part that runs on the server (Vercel functions, Postgres on Neon and Better Auth), and the PDFs are stored in a private Cloudflare R2 bucket. The public site doesn't change: it stays static."
+          }
+        },
+        "multimedia": {
+          "image": {
+            "alt": "Panel del área privada de gestión documental con datos de demostración",
+            "src": "/images/projects/cardassar/projects-cardassar-11-gestio-panel.webp",
+            "public_id": "projects-cardassar-11-gestio-panel_qyzox5"
+          }
+        }
+      }
+    },
+    {
+      "component": "asymmetric-media",
+      "props": {
+        "direction": "left",
+        "multimedia": {
+          "images": [
+            {
+              "alt": "Factura en PDF generada por el área privada, con datos de demostración",
+              "src": "/images/projects/cardassar/projects-cardassar-12-gestio-invoice.webp",
+              "public_id": "projects-cardassar-12-gestio-invoice_apgaz8"
+            },
+            {
+              "alt": "Historial de documentos con filtros por tipo, estado y fecha",
+              "src": "/images/projects/cardassar/projects-cardassar-13-gestio-history.webp",
+              "public_id": "projects-cardassar-13-gestio-history_flgpm3"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "component": "columns-media-stacked",
+      "props": {
+        "direction": "left",
+        "texts": {
+          "leftColumn": {
+            "es": "Las facturas se numeran N/AAAA con un contador por año. El número se asigna en la misma transacción que genera el PDF, lo sube y lo registra: si algo falla, se deshace todo y no quedan huecos. Los documentos no se pueden borrar ni editar, y no lo impide solo la aplicación: lo bloquea un trigger en la base de datos. Anular deja el motivo, el PDF y el número, y un doble clic nunca crea dos documentos.",
+            "ca": "Les factures es numeren N/AAAA amb un comptador per any. El número s'assigna en la mateixa transacció que genera el PDF, el puja i el registra: si alguna cosa falla, es desfà tot i no queden forats. Els documents no es poden esborrar ni editar, i no ho impedeix només l'aplicació: ho bloqueja un trigger a la base de dades. Anul·lar deixa el motiu, el PDF i el número, i un doble clic mai no crea dos documents.",
+            "en": "Invoices are numbered N/YYYY with one counter per year. The number is assigned in the same transaction that generates the PDF, uploads it and records it: if anything fails, everything rolls back and no gaps are left. Documents can't be deleted or edited, and it isn't only the application that stops it: a database trigger blocks it. Cancelling keeps the reason, the PDF and the number, and a double click never creates two documents."
+          },
+          "rightColumn": {
+            "es": "Cada factura se copia además en la hoja de cálculo que el club ya usaba, mediante un Apps Script, sin que la factura dependa de ello: si la copia falla, se reintenta. Las hojas de cobro salen de listas reutilizables y avisan de las altas y bajas respecto al mes anterior. En desarrollo uso PGlite, el mismo Postgres en WebAssembly, y el proyecto tiene 169 tests entre la gestión y los importadores de datos.",
+            "ca": "Cada factura es copia, a més, al full de càlcul que el club ja feia servir, mitjançant un Apps Script, sense que la factura en depengui: si la còpia falla, es reintenta. Els fulls de cobrament surten de llistes reutilitzables i avisen de les altes i baixes respecte al mes anterior. En desenvolupament faig servir PGlite, el mateix Postgres en WebAssembly, i el projecte té 169 tests entre la gestió i els importadors de dades.",
+            "en": "Each invoice is also copied to the spreadsheet the club already used, through an Apps Script, without the invoice depending on it: if the copy fails, it's retried. Payment sheets come from reusable lists and flag who joined or left since the previous month. In development I use PGlite, the same Postgres in WebAssembly, and the project has 169 tests across the back office and the data importers."
+          }
+        },
+        "multimedia": {
+          "image": {
+            "alt": "Carta de donativo, factura y hoja de cobro en PDF con datos de demostración",
+            "src": "/images/projects/cardassar/projects-cardassar-14-gestio-pdfs.webp",
+            "public_id": "projects-cardassar-14-gestio-pdfs_izda7q"
+          }
+        }
+      }
+    }
+  ]
+}

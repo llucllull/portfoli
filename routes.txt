@@ -8,6 +8,7 @@
 /es/projects/puro-group
 /es/projects/lluc-llull
 /es/projects/ui-kit
+/es/projects/cardassar
 /es/projects/arima
 /es/projects/blanco
 /es/projects/numad-studios
@@ -20,6 +21,7 @@
 /ca/projects/puro-group
 /ca/projects/lluc-llull
 /ca/projects/ui-kit
+/ca/projects/cardassar
 /ca/projects/arima
 /ca/projects/blanco
 /ca/projects/numad-studios
@@ -32,6 +34,7 @@
 /en/projects/puro-group
 /en/projects/lluc-llull
 /en/projects/ui-kit
+/en/projects/cardassar
 /en/projects/arima
 /en/projects/blanco
 /en/projects/numad-studios

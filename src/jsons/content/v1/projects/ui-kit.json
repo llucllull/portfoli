@@ -7,9 +7,9 @@
       "en": "UI Kit | Angular component library published on npm"
     },
     "description": {
-      "es": "Una librería Angular 22 con 35 componentes, Storybook, tests en Vitest y publicación automática en npm. La base visual que uso en mis proyectos.",
-      "ca": "Una llibreria Angular 22 amb 35 components, Storybook, tests amb Vitest i publicació automàtica a npm. La base visual que faig servir als meus projectes.",
-      "en": "An Angular 22 library with 35 components, Storybook, Vitest tests and automated npm publishing. The visual foundation behind my projects."
+      "es": "Una librería Angular 22 con 35 componentes documentados en Storybook, 326 tests en Vitest y publicación automática en npm. La base visual de mis proyectos.",
+      "ca": "Una llibreria Angular 22 amb 35 components documentats a Storybook, 326 tests amb Vitest i publicació automàtica a npm. La base visual dels meus projectes.",
+      "en": "An Angular 22 library with 35 components documented in Storybook, 326 Vitest tests and automated npm publishing. The visual foundation of my projects."
     }
   },
   "body": [
@@ -47,9 +47,9 @@
         "variant": "image",
         "multimedia": {
           "image": {
-            "alt": "Portada del UI Kit con varios componentes de la librería",
-            "src": "/images/projects/ui-kit/projects-ui-kit.png",
-            "public_id": "projects-ui-kit_wzefb6"
+            "alt": "Storybook del UI Kit con la historia del componente hero",
+            "src": "/images/projects/ui-kit/projects-ui-kit-01-hero.webp",
+            "public_id": "projects-ui-kit-01-hero_khexz6"
           }
         }
       }
@@ -97,7 +97,7 @@
               "ca": "Paquet",
               "en": "Package"
             },
-            "value": "@lluc_llull/ui-lib · v0.37.3"
+            "value": "@lluc_llull/ui-lib · v0.37.5"
           },
           {
             "label": {
@@ -105,17 +105,27 @@
               "ca": "Any",
               "en": "Year"
             },
-            "value": "2026"
+            "value": "2025 — 2026"
           }
         ],
         "buttons": [
+          {
+            "label": {
+              "es": "ver Storybook",
+              "ca": "veure Storybook",
+              "en": "view Storybook"
+            },
+            "icon": "arrow-right",
+            "url": "https://storybook.llucllull.dev",
+            "link_type": "external"
+          },
           {
             "label": {
               "es": "ver en npm",
               "ca": "veure a npm",
               "en": "view on npm"
             },
-            "icon": "arrow-right",
+            "icon": "arrow-up-right",
             "url": "https://www.npmjs.com/package/@lluc_llull/ui-lib",
             "link_type": "external"
           }
@@ -128,17 +138,18 @@
         "multimedia": {
           "images": [
             {
-              "alt": "Documentación de un componente en Storybook",
-              "src": "/images/projects/ui-kit/projects-ui-kit.png",
-              "public_id": "projects-ui-kit_wzefb6"
+              "alt": "Menú móvil y formulario de contacto de la librería en pantalla de móvil",
+              "src": "/images/projects/ui-kit/projects-ui-kit-03-mobile.webp",
+              "public_id": "projects-ui-kit-03-mobile_ufcxud"
             },
             {
-              "alt": "Estructura de entry points de la librería",
-              "src": "/images/projects/ui-kit/projects-ui-kit.png",
-              "public_id": "projects-ui-kit_wzefb6"
+              "alt": "Página de documentación de un componente en Storybook, con controles y tabla de props",
+              "src": "/images/projects/ui-kit/projects-ui-kit-02-docs.webp",
+              "public_id": "projects-ui-kit-02-docs_y8bv2b"
             }
           ]
-        }
+        },
+        "direction": "left"
       }
     },
     {
@@ -158,9 +169,9 @@
         },
         "multimedia": {
           "image": {
-            "alt": "Mapa de entry points y arquitectura del UI Kit",
-            "src": "/images/projects/ui-kit/projects-ui-kit.png",
-            "public_id": "projects-ui-kit_wzefb6"
+            "alt": "Mapa de los entry points de @lluc_llull/ui-lib",
+            "src": "/images/projects/ui-kit/projects-ui-kit-04-entry-points.webp",
+            "public_id": "projects-ui-kit-04-entry-points_bj8ccd"
           }
         }
       }
@@ -170,21 +181,21 @@
       "props": {
         "texts": {
           "leftColumn": {
-            "es": "Storybook es la documentación viva. Los componentes que más se usan tienen su historia y sus variantes, así que puedo revisar estados y comportamientos sin montar una página de prueba. La publicación también está automatizada: al empujar un tag, GitHub Actions ejecuta los tests con cobertura, compila la librería con ng-packagr y publica en npm. Si el tag no coincide con la versión del package.json, el proceso se detiene.",
-            "ca": "Storybook és la documentació viva. Els components que més es fan servir tenen la seva història i les seves variants, així que puc revisar estats i comportaments sense muntar una pàgina de prova. La publicació també està automatitzada: en pujar un tag, GitHub Actions executa els tests amb cobertura, compila la llibreria amb ng-packagr i publica a npm. Si el tag no coincideix amb la versió del package.json, el procés s'atura.",
-            "en": "Storybook is the living documentation. The components used most have their story and variants, so I can check states and behaviour without building a test page. Publishing is automated too: push a tag, GitHub Actions runs the tests with coverage, builds the library with ng-packagr and publishes to npm. If the tag doesn't match the package.json version, the process stops."
+            "es": "Storybook es la documentación viva: cada componente tiene su página con variantes, controles y un selector de tema claro / oscuro. Los formularios y los modales llevan además tests de interacción que se ejecutan dentro de la propia historia. Se despliega solo en Vercel con cada push. La publicación también está automatizada: al empujar un tag, GitHub Actions pasa los tests con cobertura, compila con ng-packagr y publica en npm. Si el tag no coincide con la versión del package.json, el proceso se detiene.",
+            "ca": "Storybook és la documentació viva: cada component té la seva pàgina amb variants, controls i un selector de tema clar / fosc. Els formularis i els modals porten a més tests d'interacció que s'executen dins la mateixa història. Es desplega tot sol a Vercel amb cada push. La publicació també està automatitzada: en pujar un tag, GitHub Actions passa els tests amb cobertura, compila amb ng-packagr i publica a npm. Si el tag no coincideix amb la versió del package.json, el procés s'atura.",
+            "en": "Storybook is the living documentation: every component has its own page with variants, controls and a light / dark theme switch. Forms and modals also carry interaction tests that run inside the story itself. It deploys to Vercel on every push. Publishing is automated too: push a tag, GitHub Actions runs the tests with coverage, builds with ng-packagr and publishes to npm. If the tag doesn't match the package.json version, the process stops."
           },
           "rightColumn": {
-            "es": "Los tests corren con Vitest y jsdom sobre los 35 componentes. La cobertura ronda el 99 % en líneas, pero lo importante es otra cosa: que un cambio en un formulario no rompa un footer. Prettier, Sass y pnpm completan el día a día. La librería se usa en este portfolio y en otros proyectos, así que cualquier mejora vuelve a todos a la vez.",
-            "ca": "Els tests corren amb Vitest i jsdom sobre els 35 components. La cobertura ronda el 99 % en línies, però l'important és una altra cosa: que un canvi en un formulari no trenqui un footer. Prettier, Sass i pnpm completen el dia a dia. La llibreria s'utilitza en aquest portfoli i en altres projectes, així que qualsevol millora torna a tots alhora.",
-            "en": "Tests run with Vitest and jsdom across all 35 components. Line coverage sits around 99%, but the real point is different: a change to a form shouldn't break a footer. Prettier, Sass and pnpm fill in the day-to-day. The library is used in this portfolio and other projects, so every improvement reaches all of them at once."
+            "es": "Hay 326 tests en Vitest y jsdom, con más del 97 % de las líneas cubiertas. El número importa menos que lo que protege: que un cambio en un formulario no rompa un footer. Prettier, Sass y pnpm completan el día a día. La librería se usa en este portfolio y en otros proyectos, así que cualquier mejora llega a todos a la vez.",
+            "ca": "Hi ha 326 tests amb Vitest i jsdom, amb més del 97 % de les línies cobertes. El número importa menys que el que protegeix: que un canvi en un formulari no trenqui un footer. Prettier, Sass i pnpm completen el dia a dia. La llibreria s'utilitza en aquest portfoli i en altres projectes, així que qualsevol millora arriba a tots alhora.",
+            "en": "There are 326 tests in Vitest and jsdom, covering more than 97% of lines. The number matters less than what it protects: a change to a form shouldn't break a footer. Prettier, Sass and pnpm fill in the day-to-day. The library is used in this portfolio and other projects, so every improvement reaches all of them at once."
           }
         },
         "multimedia": {
           "image": {
-            "alt": "Pipeline de GitHub Actions y resultados de tests del UI Kit",
-            "src": "/images/projects/ui-kit/projects-ui-kit.png",
-            "public_id": "projects-ui-kit_wzefb6"
+            "alt": "Pasos del workflow de publicación en GitHub Actions y resultado de los tests",
+            "src": "/images/projects/ui-kit/projects-ui-kit-05-pipeline.webp",
+            "public_id": "projects-ui-kit-05-pipeline_hdu7ws"
           }
         }
       }
@@ -202,29 +213,29 @@
         "multimedia": {
           "images": [
             {
-              "alt": "Componente hero documentado en Storybook",
-              "src": "/images/projects/ui-kit/projects-ui-kit.png",
-              "public_id": "projects-ui-kit_wzefb6"
+              "alt": "Componente hero con imagen a sangre completa en Storybook",
+              "src": "/images/projects/ui-kit/projects-ui-kit-06-mosaic-hero.webp",
+              "public_id": "projects-ui-kit-06-mosaic-hero_mke29u"
             },
             {
-              "alt": "Formulario de contacto con sus estados de validación",
-              "src": "/images/projects/ui-kit/projects-ui-kit.png",
-              "public_id": "projects-ui-kit_wzefb6"
+              "alt": "Formulario de contacto mostrando sus errores de validación",
+              "src": "/images/projects/ui-kit/projects-ui-kit-07-mosaic-form.webp",
+              "public_id": "projects-ui-kit-07-mosaic-form_mh3rvd"
             },
             {
-              "alt": "Variantes de cabeceras y footers de la librería",
-              "src": "/images/projects/ui-kit/projects-ui-kit.png",
-              "public_id": "projects-ui-kit_wzefb6"
+              "alt": "Footer visual de la librería en Storybook",
+              "src": "/images/projects/ui-kit/projects-ui-kit-08-mosaic-footer.webp",
+              "public_id": "projects-ui-kit-08-mosaic-footer_k0xyhg"
             },
             {
-              "alt": "Componentes de mosaico y parallax del UI Kit",
-              "src": "/images/projects/ui-kit/projects-ui-kit.png",
-              "public_id": "projects-ui-kit_wzefb6"
+              "alt": "Mosaico editorial de imágenes en tema oscuro",
+              "src": "/images/projects/ui-kit/projects-ui-kit-09-mosaic-grid.webp",
+              "public_id": "projects-ui-kit-09-mosaic-grid_azs8t0"
             },
             {
-              "alt": "Modales y sliders de la librería en Storybook",
-              "src": "/images/projects/ui-kit/projects-ui-kit.png",
-              "public_id": "projects-ui-kit_wzefb6"
+              "alt": "Selector de idioma y menú móvil de la librería",
+              "src": "/images/projects/ui-kit/projects-ui-kit-10-mosaic-modals.webp",
+              "public_id": "projects-ui-kit-10-mosaic-modals_leiv2e"
             }
           ]
         }
