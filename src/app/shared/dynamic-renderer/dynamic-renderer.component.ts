@@ -33,6 +33,8 @@ export class DynamicRendererComponent {
     instance: unknown;
   }>();
   private rendered = false;
+  /** Cada render tiene su generación; si llega otro, el anterior deja de crear componentes. */
+  private renderGeneration = 0;
   private isBrowser = isPlatformBrowser(inject(PLATFORM_ID));
 
   constructor(private vcr: ViewContainerRef) {
@@ -42,14 +44,16 @@ export class DynamicRendererComponent {
       // Limpiar componentes anteriores antes de re-renderizar
       this.vcr.clear();
       this.rendered = false;
-      this.render(comps);
+      this.render(comps, ++this.renderGeneration);
     });
   }
 
-  private async render(comps: BodyComponent<any>[]) {
+  private async render(comps: BodyComponent<any>[], generation: number) {
     this.rendered = true; // Se queda en true para siempre
+    const isStale = () => generation !== this.renderGeneration;
 
     for (let i = 0; i < comps.length; i++) {
+      if (isStale()) return;
       const c = comps[i];
       const isFirst = i === 0;
 
@@ -57,21 +61,21 @@ export class DynamicRendererComponent {
       if (!isFirst && this.isBrowser && 'requestIdleCallback' in window) {
         await new Promise<void>((resolve) => {
           requestIdleCallback(async () => {
-            await this.createComponent(c);
+            if (!isStale()) await this.createComponent(c, isStale);
             resolve();
           });
         });
       } else {
-        await this.createComponent(c);
+        await this.createComponent(c, isStale);
       }
 
-      if (isFirst) {
+      if (isFirst && !isStale()) {
         this.firstComponentRendered.emit();
       }
     }
   }
 
-  private async createComponent(c: BodyComponent<any>) {
+  private async createComponent(c: BodyComponent<any>, isStale: () => boolean = () => false) {
     let component = COMPONENT_CACHE[c.name];
 
     if (!component) {
@@ -83,6 +87,9 @@ export class DynamicRendererComponent {
       component = await loader();
       COMPONENT_CACHE[c.name] = component;
     }
+
+    // El import dinámico es asíncrono: puede haber empezado otro render mientras tanto.
+    if (isStale()) return;
 
     const ref = this.vcr.createComponent(component);
 
