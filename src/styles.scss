@@ -1,8 +1,43 @@
+// Fuentes del sistema ajustadas a las medidas de cada fuente web. Mientras la fuente
+// web descarga, el texto ocupa casi lo mismo y no se recoloca cuando llega.
+@font-face {
+  font-family: "ppneuemontreal-fallback";
+  src: local("Arial"), local("Helvetica"), local("Roboto");
+  size-adjust: 93.6%;
+  ascent-override: 102.6%;
+  descent-override: 25.6%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "anonymous-pro-fallback";
+  src: local("Courier New"), local("Courier");
+  size-adjust: 91%;
+  ascent-override: 90.1%;
+  descent-override: 19.8%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "amador-fallback";
+  src: local("Arial"), local("Helvetica");
+  size-adjust: 70.6%;
+  ascent-override: 114.7%;
+  descent-override: 26.9%;
+  line-gap-override: 0%;
+}
+
+// Los controles de formulario no heredan la fuente por defecto y salían en Arial.
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
 :root {
   //Fonts
-  --font-title-home: "amador-w01-regular", sans-serif;
-  --font-titles: "Anonymous Pro", monospace;
-  --font-base: "ppneuemontreal-book", sans-serif;
+  --font-title-home: "amador-w01-regular", "amador-fallback", sans-serif;
+  --font-titles: "Anonymous Pro", "anonymous-pro-fallback", monospace;
+  --font-base: "ppneuemontreal-book", "ppneuemontreal-fallback", sans-serif;
   --font-size-base: 16px;
 
   //Spacings

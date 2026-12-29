@@ -66,6 +66,9 @@ export const COMPONENT_REGISTRY: Record<string, ComponentLoader> = {
   'timeline': () =>
     import('@lluc_llull/ui-lib/content/timeline-item').then((m) => m.TimelineComponent),
 
+  'work-list': () =>
+    import('@lluc_llull/ui-lib/content/work-list').then((m) => m.WorkListComponent),
+
   'bento-grid': () =>
     import('@lluc_llull/ui-lib/content/bento-grid').then((m) => m.BentoGridComponent),
 

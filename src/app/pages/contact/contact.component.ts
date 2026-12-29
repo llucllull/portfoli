@@ -14,16 +14,8 @@ import { Subscription, firstValueFrom } from 'rxjs';
   imports: PAGE_IMPORTS,
   template: `
     @if (page(); as pageData) {
-      @if (hasHeroAsFirstComponent && !heroRendered()) {
-        <div
-          class="hero-loading-placeholder col-span-full"
-          aria-hidden="true"
-        ></div>
-      }
-
       <dynamic-renderer
         [components]="pageData.body"
-        (firstComponentRendered)="markFirstComponentAsRendered()"
         (componentCreated)="onComponentCreated($event)"
       ></dynamic-renderer>
     }

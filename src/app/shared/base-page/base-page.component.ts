@@ -4,10 +4,10 @@ import {
   Component,
   computed,
   effect,
-  signal,
 } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
-import { ActivatedRoute, Router } from '@angular/router';
+import { ActivatedRoute, NavigationEnd, Router } from '@angular/router';
+import { filter, map } from 'rxjs';
 
 import { MapperService } from '@lluc_llull/ui-lib/mapper';
 import { ContentStore } from '../../services/content/content.store';
@@ -21,21 +21,27 @@ import { DynamicRendererComponent } from '../dynamic-renderer/dynamic-renderer.c
   standalone: true,
   imports: [CommonModule, DynamicRendererComponent],
   templateUrl: './base-page.component.html',
-  styles: `
-    .hero-loading-placeholder {
-      min-height: calc(100vh - 10rem);
-    }
-  `,
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class BasePageComponent {
-  private url = toSignal(this.route.url);
   private params = toSignal(this.route.paramMap);
   private lastSlug = '';
-  protected heroRendered = signal(false);
+
+  /**
+   * URL actual como signal. `router.url` no lo es: si el componente se reutiliza
+   * (de un proyecto a otro) y la página siguiente ya estaba en el store, el computed
+   * no se enteraba del cambio y seguía mostrando la página anterior.
+   */
+  private currentUrl = toSignal(
+    this.router.events.pipe(
+      filter((e): e is NavigationEnd => e instanceof NavigationEnd),
+      map((e) => e.urlAfterRedirects),
+    ),
+    { initialValue: this.router.url },
+  );
 
   slug = computed(() => {
-    const url = this.router.url;
+    const url = this.currentUrl().split(/[?#]/)[0];
 
     const parts = url.split('/').filter(Boolean);
 
@@ -52,11 +58,6 @@ export class BasePageComponent {
     protected router: Router,
     private seoService: SeoService,
   ) {
-    effect(() => {
-      this.page();
-      this.heroRendered.set(false);
-    });
-
     effect(() => {
       const params = this.params();
 
@@ -116,11 +117,4 @@ export class BasePageComponent {
     };
   });
 
-  protected get hasHeroAsFirstComponent(): boolean {
-    return this.page().body[0]?.name === 'hero-section';
-  }
-
-  protected markFirstComponentAsRendered(): void {
-    this.heroRendered.set(true);
-  }
 }
