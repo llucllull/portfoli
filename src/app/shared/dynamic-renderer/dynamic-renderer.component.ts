@@ -1,19 +1,14 @@
-import { isPlatformBrowser } from '@angular/common';
 import {
   Component,
   EventEmitter,
   Output,
-  PLATFORM_ID,
+  Type,
   ViewContainerRef,
   effect,
-  inject,
   input,
 } from '@angular/core';
 import { BodyComponent } from '@lluc_llull/ui-lib/interfaces';
-import {
-  COMPONENT_CACHE,
-  COMPONENT_REGISTRY,
-} from './component-registry.service';
+import { COMPONENT_CACHE, loadComponentType } from './component-registry.service';
 
 @Component({
   selector: 'dynamic-renderer',
@@ -32,65 +27,53 @@ export class DynamicRendererComponent {
     name: string;
     instance: unknown;
   }>();
-  private rendered = false;
   /** Cada render tiene su generación; si llega otro, el anterior deja de crear componentes. */
   private renderGeneration = 0;
-  private isBrowser = isPlatformBrowser(inject(PLATFORM_ID));
+  /** Contenido pintado ahora mismo, para no repetir el render cuando llega el mismo cuerpo otra vez. */
+  private renderedSignature = '';
 
   constructor(private vcr: ViewContainerRef) {
     effect(() => {
       const comps = this.components();
       if (!comps?.length) return; // Nunca limpiar si llega vacío
-      // Limpiar componentes anteriores antes de re-renderizar
-      this.vcr.clear();
-      this.rendered = false;
+      const signature = this.signatureOf(comps);
+      // La página puede recalcularse con el mismo contenido (hidratación, store): repintar haría saltar el layout.
+      if (signature === this.renderedSignature && this.vcr.length) return;
+      this.renderedSignature = signature;
       this.render(comps, ++this.renderGeneration);
     });
   }
 
-  private async render(comps: BodyComponent<any>[], generation: number) {
-    this.rendered = true; // Se queda en true para siempre
-    const isStale = () => generation !== this.renderGeneration;
-
-    for (let i = 0; i < comps.length; i++) {
-      if (isStale()) return;
-      const c = comps[i];
-      const isFirst = i === 0;
-
-      // requestIdleCallback solo en browser y solo para componentes no críticos
-      if (!isFirst && this.isBrowser && 'requestIdleCallback' in window) {
-        await new Promise<void>((resolve) => {
-          requestIdleCallback(async () => {
-            if (!isStale()) await this.createComponent(c, isStale);
-            resolve();
-          });
-        });
-      } else {
-        await this.createComponent(c, isStale);
-      }
-
-      if (isFirst && !isStale()) {
-        this.firstComponentRendered.emit();
-      }
+  private signatureOf(comps: BodyComponent<any>[]): string {
+    try {
+      return JSON.stringify(comps.map((c) => [c.name, c.props]));
+    } catch {
+      return `${Date.now()}-${Math.random()}`; // sin firma fiable, se pinta siempre
     }
   }
 
-  private async createComponent(c: BodyComponent<any>, isStale: () => boolean = () => false) {
-    let component = COMPONENT_CACHE[c.name];
+  private async render(comps: BodyComponent<any>[], generation: number) {
+    const isStale = () => generation !== this.renderGeneration;
 
-    if (!component) {
-      const loader = COMPONENT_REGISTRY[c.name];
-      if (!loader) {
-        console.warn(`Component "${c.name}" not registered`);
-        return;
-      }
-      component = await loader();
-      COMPONENT_CACHE[c.name] = component;
-    }
-
-    // El import dinámico es asíncrono: puede haber empezado otro render mientras tanto.
+    // Primero se cargan todos los componentes y después se cambia la vista de una vez.
+    // Si se vaciara antes y se crearan de uno en uno, la página quedaría a medias unos
+    // instantes y el footer subiría y bajaría (CLS). Normalmente ya vienen cargados desde
+    // el resolver de la ruta y el cambio es síncrono.
+    const cached = comps.map((c) => COMPONENT_CACHE[c.name]);
+    const types = cached.every(Boolean)
+      ? cached
+      : await Promise.all(comps.map((c) => loadComponentType(c.name)));
     if (isStale()) return;
 
+    this.vcr.clear();
+    comps.forEach((c, i) => {
+      const type = types[i];
+      if (type) this.createComponent(c, type);
+      if (i === 0) this.firstComponentRendered.emit();
+    });
+  }
+
+  private createComponent(c: BodyComponent<any>, component: Type<any>) {
     const ref = this.vcr.createComponent(component);
 
     for (const key in c.props) {

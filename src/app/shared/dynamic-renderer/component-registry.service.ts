@@ -62,6 +62,24 @@ export const COMPONENT_REGISTRY: Record<string, ComponentLoader> = {
 
   'text-mosaic-hero': () =>
     import('@lluc_llull/ui-lib/content/text-mosaic-hero').then((m) => m.TextMosaicHeroComponent),
+
+  'timeline': () =>
+    import('@lluc_llull/ui-lib/content/timeline-item').then((m) => m.TimelineComponent),
+
+  'bento-grid': () =>
+    import('@lluc_llull/ui-lib/content/bento-grid').then((m) => m.BentoGridComponent),
+
+  'feature-grid': () =>
+    import('@lluc_llull/ui-lib/content/feature-grid').then((m) => m.FeatureGridComponent),
+
+  'image-scroll': () =>
+    import('@lluc_llull/ui-lib/content/image-scroll').then((m) => m.ImageScrollComponent),
+
+  'text-block': () =>
+    import('@lluc_llull/ui-lib/content/text-block').then((m) => m.TextBlockComponent),
+
+  'showcase-grid': () =>
+    import('@lluc_llull/ui-lib/content/showcase-grid').then((m) => m.ShowcaseGridComponent),
 };
 
 export const COMPONENT_CACHE: Record<string, Type<any>> = {};
@@ -72,4 +90,25 @@ export async function preloadComponents() {
       COMPONENT_CACHE[key] = await loader();
     }),
   );
+}
+
+/** Carga (una sola vez) la clase de un componente del registro. */
+export async function loadComponentType(name: string): Promise<Type<any> | undefined> {
+  if (COMPONENT_CACHE[name]) return COMPONENT_CACHE[name];
+  const loader = COMPONENT_REGISTRY[name];
+  if (!loader) {
+    console.warn(`Component "${name}" not registered`);
+    return undefined;
+  }
+  COMPONENT_CACHE[name] = await loader();
+  return COMPONENT_CACHE[name];
+}
+
+/**
+ * Deja cargados los componentes de una página antes de activar la ruta. Así, al hidratar,
+ * el renderer los crea en el mismo instante en que Angular retira el HTML prerenderizado
+ * y la página no se queda vacía entre medias (CLS).
+ */
+export async function preloadPageComponents(names: string[]): Promise<void> {
+  await Promise.all([...new Set(names)].map((name) => loadComponentType(name)));
 }

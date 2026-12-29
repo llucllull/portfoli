@@ -123,6 +123,68 @@
       }
     },
     {
+      "component": "bento-grid",
+      "props": {
+        "texts": {
+          "title": {
+            "es": "El club en cifras",
+            "ca": "El club en xifres",
+            "en": "The club in numbers"
+          }
+        },
+        "items": [
+          {
+            "texts": {
+              "value": "14",
+              "text": {
+                "es": "plantillas, del primer equipo al fútbol base, cada una con su página",
+                "ca": "plantilles, del primer equip al futbol base, cadascuna amb la seva pàgina",
+                "en": "squads, from the first team to the academy, each with its own page"
+              }
+            },
+            "tone": "highlight",
+            "size": "regular"
+          },
+          {
+            "texts": {
+              "value": "197",
+              "text": {
+                "es": "jugadores federados esta temporada",
+                "ca": "jugadors federats aquesta temporada",
+                "en": "registered players this season"
+              }
+            },
+            "tone": "surface",
+            "size": "regular"
+          },
+          {
+            "texts": {
+              "value": "41",
+              "text": {
+                "es": "técnicos, delegados y auxiliares",
+                "ca": "tècnics, delegats i auxiliars",
+                "en": "coaches, team delegates and assistants"
+              }
+            },
+            "tone": "dark",
+            "size": "regular"
+          },
+          {
+            "texts": {
+              "value": "120",
+              "text": {
+                "es": "patrocinadores que apoyan al club",
+                "ca": "patrocinadors que donen suport al club",
+                "en": "sponsors backing the club"
+              }
+            },
+            "tone": "surface",
+            "size": "regular"
+          }
+        ]
+      }
+    },
+    {
       "component": "asymmetric-media",
       "props": {
         "direction": "left",
@@ -193,13 +255,6 @@
     {
       "component": "mosaic-grid",
       "props": {
-        "texts": {
-          "editorialText": {
-            "es": "La web de un club de pueblo no necesita parecer pequeña. Necesita que el resultado del domingo esté ahí el domingo.",
-            "ca": "La web d'un club de poble no ha de semblar petita. Ha de tenir el resultat de diumenge penjat diumenge.",
-            "en": "A village club's website doesn't need to look small. It needs Sunday's result to be there on Sunday."
-          }
-        },
         "multimedia": {
           "images": [
             {
@@ -232,73 +287,220 @@
       }
     },
     {
-      "component": "media-intro",
+      "component": "image-scroll",
       "props": {
-        "direction": "left",
         "texts": {
-          "highlightedText": {
+          "title": {
             "es": "Detrás de la web, el despacho del club.",
             "ca": "Darrere la web, el despatx del club.",
             "en": "Behind the website, the club's back office."
           },
-          "secondaryText": {
-            "es": "El club hacía sus facturas, cartas de donativo, avisos de cuotas y hojas de firma a mano. Ahora lo hace desde un área privada en /gestio: elige el tipo de documento, rellena los campos y obtiene el PDF con el formato del club. Es la única parte que se ejecuta en servidor (funciones de Vercel, Postgres en Neon y Better Auth) y los PDF se guardan en un bucket privado de Cloudflare R2. La web pública no cambia: sigue siendo estática.",
-            "ca": "El club feia les factures, les cartes de donatiu, els avisos de quotes i els fulls de signatura a mà. Ara ho fa des d'una àrea privada a /gestio: tria el tipus de document, omple els camps i obté el PDF amb el format del club. És l'única part que s'executa al servidor (funcions de Vercel, Postgres a Neon i Better Auth) i els PDF es guarden en un bucket privat de Cloudflare R2. La web pública no canvia: continua sent estàtica.",
-            "en": "The club used to make its invoices, donation letters, fee notices and signature sheets by hand. Now it does it from a private area at /gestio: pick the document type, fill in the fields and get the PDF in the club's format. It's the only part that runs on the server (Vercel functions, Postgres on Neon and Better Auth), and the PDFs are stored in a private Cloudflare R2 bucket. The public site doesn't change: it stays static."
+          "text": {
+            "es": "El club hacía a mano sus facturas, cartas de donativo, avisos de cuotas y hojas de firma. Ahora las prepara desde un área privada. Es la única parte que se ejecuta en servidor; la web pública sigue siendo estática.",
+            "ca": "El club feia a mà les factures, cartes de donatiu, avisos de quotes i fulls de signatura. Ara les prepara des d'una àrea privada. És l'única part que s'executa en servidor; el web públic continua sent estàtic.",
+            "en": "The club used to do its invoices, donation letters, fee notices and sign-in sheets by hand. Now it prepares them from a private area. It is the only part that runs on a server; the public site is still static."
           }
         },
-        "multimedia": {
-          "image": {
-            "alt": "Panel del área privada de gestión documental con datos de demostración",
-            "src": "/images/projects/cardassar/projects-cardassar-11-gestio-panel.webp",
-            "public_id": "projects-cardassar-11-gestio-panel_qyzox5"
-          }
-        }
-      }
-    },
-    {
-      "component": "asymmetric-media",
-      "props": {
-        "direction": "left",
-        "multimedia": {
-          "images": [
-            {
-              "alt": "Factura en PDF generada por el área privada, con datos de demostración",
-              "src": "/images/projects/cardassar/projects-cardassar-12-gestio-invoice.webp",
-              "public_id": "projects-cardassar-12-gestio-invoice_apgaz8"
+        "items": [
+          {
+            "texts": {
+              "title": {
+                "es": "Elegir el documento",
+                "ca": "Triar el document",
+                "en": "Pick the document"
+              },
+              "text": {
+                "es": "En /gestio se elige el tipo de documento y se rellenan sus campos. Funciones de Vercel, Postgres en Neon y Better Auth para el acceso.",
+                "ca": "A /gestio es tria el tipus de document i s'omplen els camps. Funcions de Vercel, Postgres a Neon i Better Auth per a l'accés.",
+                "en": "In /gestio you pick the document type and fill in its fields. Vercel functions, Postgres on Neon and Better Auth for sign-in."
+              }
             },
-            {
-              "alt": "Historial de documentos con filtros por tipo, estado y fecha",
-              "src": "/images/projects/cardassar/projects-cardassar-13-gestio-history.webp",
-              "public_id": "projects-cardassar-13-gestio-history_flgpm3"
+            "multimedia": {
+              "image": {
+                "src": "/images/projects/cardassar/projects-cardassar-16-scroll-panel.webp",
+                "public_id": "5-projects-cardassar-16-scroll-panel_ftn1u2",
+                "alt": "Panel del área privada con los tipos de documento, con datos de demostración"
+              }
             }
-          ]
+          },
+          {
+            "texts": {
+              "title": {
+                "es": "El PDF con el formato del club",
+                "ca": "El PDF amb el format del club",
+                "en": "A PDF in the club's format"
+              },
+              "text": {
+                "es": "Al guardar sale el PDF y se sube a un bucket privado de Cloudflare R2. Las facturas se numeran N/AAAA con un contador por año, asignado en la misma transacción: si algo falla, se deshace todo y no quedan huecos.",
+                "ca": "En desar surt el PDF i es puja a un bucket privat de Cloudflare R2. Les factures es numeren N/AAAA amb un comptador per any, assignat a la mateixa transacció: si alguna cosa falla, es desfà tot i no queden forats.",
+                "en": "Saving produces the PDF and uploads it to a private Cloudflare R2 bucket. Invoices are numbered N/YYYY with a yearly counter assigned in the same transaction: if anything fails, it all rolls back and no gaps are left."
+              }
+            },
+            "multimedia": {
+              "image": {
+                "src": "/images/projects/cardassar/projects-cardassar-17-scroll-invoice.webp",
+                "public_id": "6-projects-cardassar-17-scroll-invoice_traiz2",
+                "alt": "Formulario de factura y el PDF que genera, con datos de demostración"
+              }
+            }
+          },
+          {
+            "texts": {
+              "title": {
+                "es": "Un historial que no se puede borrar",
+                "ca": "Un historial que no es pot esborrar",
+                "en": "A history that can't be deleted"
+              },
+              "text": {
+                "es": "La aplicación no deja editar ni borrar documentos, y un trigger en la base de datos también lo bloquea. Anular guarda el motivo, el PDF y el número, y un doble clic nunca crea dos documentos.",
+                "ca": "L'aplicació no deixa editar ni esborrar documents, i un trigger a la base de dades també ho bloqueja. Anul·lar desa el motiu, el PDF i el número, i un doble clic mai no crea dos documents.",
+                "en": "The app won't let anyone edit or delete a document, and a database trigger blocks it as well. Voiding keeps the reason, the PDF and the number, and a double click never creates two documents."
+              }
+            },
+            "multimedia": {
+              "image": {
+                "src": "/images/projects/cardassar/projects-cardassar-18-scroll-history.webp",
+                "public_id": "7-projects-cardassar-18-scroll-history_ckchvm",
+                "alt": "Historial de documentos con filtros por tipo, estado y fecha"
+              }
+            }
+          },
+          {
+            "texts": {
+              "title": {
+                "es": "Cuotas, hojas de cobro y la hoja de cálculo de siempre",
+                "ca": "Quotes, fulls de cobrament i el full de càlcul de sempre",
+                "en": "Fees, payment sheets and the old spreadsheet"
+              },
+              "text": {
+                "es": "Cada factura se copia en la hoja de cálculo que el club ya usaba, con un Apps Script que reintenta si falla. Las hojas de cobro salen de listas reutilizables y avisan de altas y bajas. Hay 169 tests entre la gestión y los importadores.",
+                "ca": "Cada factura es copia al full de càlcul que el club ja feia servir, amb un Apps Script que reintenta si falla. Els fulls de cobrament surten de llistes reutilitzables i avisen d'altes i baixes. Hi ha 169 tests entre la gestió i els importadors.",
+                "en": "Each invoice is copied to the spreadsheet the club already used, through an Apps Script that retries on failure. Payment sheets come from reusable lists and flag who joined or left. There are 169 tests across the admin area and the importers."
+              }
+            },
+            "multimedia": {
+              "image": {
+                "src": "/images/projects/cardassar/projects-cardassar-19-scroll-documents.webp",
+                "public_id": "8-projects-cardassar-19-scroll-documents_rrd9ba",
+                "alt": "Carta de donativo y hoja de cobro en PDF, con datos de demostración"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "component": "text-block",
+      "props": {
+        "variant": "quote",
+        "texts": {
+          "text": {
+            "es": "En la web de un club de pueblo, lo importante es que el resultado del domingo esté publicado el domingo.",
+            "ca": "Al web d'un club de poble, el que importa és que el resultat de diumenge estigui publicat diumenge.",
+            "en": "On a village club's website, what matters is that Sunday's result is up on Sunday."
+          }
         }
       }
     },
     {
-      "component": "columns-media-stacked",
+      "component": "showcase-grid",
       "props": {
-        "direction": "left",
         "texts": {
-          "leftColumn": {
-            "es": "Las facturas se numeran N/AAAA con un contador por año. El número se asigna en la misma transacción que genera el PDF, lo sube y lo registra: si algo falla, se deshace todo y no quedan huecos. Los documentos no se pueden borrar ni editar, y no lo impide solo la aplicación: lo bloquea un trigger en la base de datos. Anular deja el motivo, el PDF y el número, y un doble clic nunca crea dos documentos.",
-            "ca": "Les factures es numeren N/AAAA amb un comptador per any. El número s'assigna en la mateixa transacció que genera el PDF, el puja i el registra: si alguna cosa falla, es desfà tot i no queden forats. Els documents no es poden esborrar ni editar, i no ho impedeix només l'aplicació: ho bloqueja un trigger a la base de dades. Anul·lar deixa el motiu, el PDF i el número, i un doble clic mai no crea dos documents.",
-            "en": "Invoices are numbered N/YYYY with one counter per year. The number is assigned in the same transaction that generates the PDF, uploads it and records it: if anything fails, everything rolls back and no gaps are left. Documents can't be deleted or edited, and it isn't only the application that stops it: a database trigger blocks it. Cancelling keeps the reason, the PDF and the number, and a double click never creates two documents."
-          },
-          "rightColumn": {
-            "es": "Cada factura se copia además en la hoja de cálculo que el club ya usaba, mediante un Apps Script, sin que la factura dependa de ello: si la copia falla, se reintenta. Las hojas de cobro salen de listas reutilizables y avisan de las altas y bajas respecto al mes anterior. En desarrollo uso PGlite, el mismo Postgres en WebAssembly, y el proyecto tiene 169 tests entre la gestión y los importadores de datos.",
-            "ca": "Cada factura es copia, a més, al full de càlcul que el club ja feia servir, mitjançant un Apps Script, sense que la factura en depengui: si la còpia falla, es reintenta. Els fulls de cobrament surten de llistes reutilitzables i avisen de les altes i baixes respecte al mes anterior. En desenvolupament faig servir PGlite, el mateix Postgres en WebAssembly, i el projecte té 169 tests entre la gestió i els importadors de dades.",
-            "en": "Each invoice is also copied to the spreadsheet the club already used, through an Apps Script, without the invoice depending on it: if the copy fails, it's retried. Payment sheets come from reusable lists and flag who joined or left since the previous month. In development I use PGlite, the same Postgres in WebAssembly, and the project has 169 tests across the back office and the data importers."
+          "title": {
+            "es": "Más proyectos",
+            "ca": "Més projectes",
+            "en": "More projects"
           }
         },
-        "multimedia": {
-          "image": {
-            "alt": "Carta de donativo, factura y hoja de cobro en PDF con datos de demostración",
-            "src": "/images/projects/cardassar/projects-cardassar-14-gestio-pdfs.webp",
-            "public_id": "projects-cardassar-14-gestio-pdfs_izda7q"
+        "buttons": [
+          {
+            "page": "projects",
+            "url": "",
+            "icon": "",
+            "label": {
+              "es": "ver todos",
+              "ca": "veure'ls tots",
+              "en": "see all"
+            },
+            "link_type": "internal"
           }
-        }
+        ],
+        "items": [
+          {
+            "texts": {
+              "title": {
+                "es": "Arima",
+                "ca": "Arima",
+                "en": "Arima"
+              },
+              "text": {
+                "es": "Migración a SSR y una capa de datos unificada para Arima Hotel.",
+                "ca": "Migració a SSR i una capa de dades unificada per a Arima Hotel.",
+                "en": "SSR migration and a unified data layer for Arima Hotel."
+              },
+              "meta": "Angular 17, SSR"
+            },
+            "multimedia": {
+              "image": {
+                "alt": "Portada de la web de Arima Hotel",
+                "src": "/images/projects/arima/projects-arima.png",
+                "public_id": "projects-arima_pa88ax"
+              }
+            },
+            "buttons": [
+              {
+                "page": "projects/arima",
+                "url": "",
+                "icon": "",
+                "label": {
+                  "es": "ver proyecto",
+                  "ca": "veure projecte",
+                  "en": "view project"
+                },
+                "link_type": "internal"
+              }
+            ]
+          },
+          {
+            "texts": {
+              "title": {
+                "es": "Blanco",
+                "ca": "Blanco",
+                "en": "Blanco"
+              },
+              "text": {
+                "es": "Motor de reservas e interfaz para Blanco Hotel Formentera.",
+                "ca": "Motor de reserves i interfície per a Blanco Hotel Formentera.",
+                "en": "Booking engine and interface for Blanco Hotel Formentera."
+              },
+              "meta": {
+                "es": "Angular 17, motor de reservas",
+                "ca": "Angular 17, motor de reserves",
+                "en": "Angular 17, booking engine"
+              }
+            },
+            "multimedia": {
+              "image": {
+                "alt": "Portada de la web de Blanco Hotel Formentera",
+                "src": "/images/projects/blanco/projects-blanco.png",
+                "public_id": "projects-blanco_jeilrb"
+              }
+            },
+            "buttons": [
+              {
+                "page": "projects/blanco",
+                "url": "",
+                "icon": "",
+                "label": {
+                  "es": "ver proyecto",
+                  "ca": "veure projecte",
+                  "en": "view project"
+                },
+                "link_type": "internal"
+              }
+            ]
+          }
+        ]
       }
     }
   ]

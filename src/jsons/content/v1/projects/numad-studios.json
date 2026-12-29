@@ -174,39 +174,67 @@
       }
     },
     {
-      "component": "columns-media-stacked",
+      "component": "feature-grid",
       "props": {
         "texts": {
-          "leftColumn": {
-            "es": "En Bitbucket trabajé sobre las pipelines: build, tests y despliegue. Recortamos pasos y tiempos para que una entrega no se convirtiera en una espera. Prefiero pipelines aburridas: si no hablamos de ellas, es que funcionan.",
-            "ca": "A Bitbucket vaig treballar sobre les pipelines: build, tests i desplegament. Vam retallar passos i temps perquè un lliurament no es convertís en una espera. Prefereixo pipelines avorrides: si no en parlem, és que funcionen.",
-            "en": "On Bitbucket I worked on the pipelines: build, tests and deploy. We cut steps and waiting time so a release wouldn't turn into a hold-up. I prefer boring pipelines: if nobody talks about them, they're working."
-          },
-          "rightColumn": {
-            "es": "La parte de estilos y SEO también cayó de mi lado. Componentes responsivos, HTML semántico y datos estructurados para un negocio que vive de que lo encuentren. Añadir eso al final suele salir caro; hacerlo mientras se construye, no.",
-            "ca": "La part d'estils i SEO també va caure del meu costat. Components responsius, HTML semàntic i dades estructurades per a un negoci que viu de que el trobin. Afegir-ho al final sol sortir car; fer-ho mentre es construeix, no.",
-            "en": "Styles and SEO landed on my side too. Responsive components, semantic HTML and structured data for a business that lives on being found. Bolting that on at the end usually costs more; doing it while building doesn't."
+          "pretitle": {
+            "es": "Mi parte en el proyecto",
+            "ca": "La meva part al projecte",
+            "en": "My part in the project"
           }
         },
-        "multimedia": {
-          "image": {
-            "alt": "Componentes y estilos de Numad Studios",
-            "src": "/images/projects/numad/projects-numad.png",
-            "public_id": "7_gojlba"
+        "items": [
+          {
+            "texts": {
+              "title": {
+                "es": "Llamadas a la API centralizadas",
+                "ca": "Crides a l'API centralitzades",
+                "en": "Centralized API calls"
+              },
+              "text": {
+                "es": "La disponibilidad y las tarifas se piden desde un solo sitio, no desde diez. Con el flujo claro, los componentes que muestran esos datos son más fáciles de mantener.",
+                "ca": "La disponibilitat i les tarifes es demanen des d'un sol lloc, no des de deu. Amb el flux clar, els components que mostren aquestes dades són més fàcils de mantenir.",
+                "en": "Availability and rates are requested from one place, not ten. With a clear flow, the components that show that data are easier to maintain."
+              },
+              "tag": "REST API"
+            }
+          },
+          {
+            "texts": {
+              "title": {
+                "es": "Pipelines",
+                "ca": "Pipelines",
+                "en": "Pipelines"
+              },
+              "text": {
+                "es": "Build, tests y despliegue en Bitbucket con menos pasos y menos espera. Prefiero pipelines aburridas: si no hablamos de ellas, es que funcionan.",
+                "ca": "Build, tests i desplegament a Bitbucket amb menys passos i menys espera. Prefereixo pipelines avorrides: si no en parlam, és que funcionen.",
+                "en": "Build, tests and deploys on Bitbucket with fewer steps and less waiting. I like boring pipelines: if nobody talks about them, they work."
+              },
+              "tag": "Bitbucket Pipelines"
+            }
+          },
+          {
+            "texts": {
+              "title": {
+                "es": "Estilos y SEO",
+                "ca": "Estils i SEO",
+                "en": "Styles and SEO"
+              },
+              "text": {
+                "es": "Componentes responsivos, HTML semántico y datos estructurados, hechos mientras se construía la web y no al final, cuando sale caro.",
+                "ca": "Components responsius, HTML semàntic i dades estructurades, fets mentre es construïa el web i no al final, quan surt car.",
+                "en": "Responsive components, semantic HTML and structured data, done while the site was being built rather than at the end, when it gets expensive."
+              },
+              "tag": "SEO"
+            }
           }
-        }
+        ]
       }
     },
     {
       "component": "mosaic-grid",
       "props": {
-        "texts": {
-          "editorialText": {
-            "es": "Numad mezcla estancias cortas y largas, y la web tenía que hacer lo mismo sin complicarse. Esa idea de simplicidad bajo un modelo complejo es lo que me llevo del proyecto.",
-            "ca": "Numad barreja estades curtes i llargues, i la web havia de fer el mateix sense complicar-se. Aquesta idea de simplicitat sota un model complex és el que m'emporto del projecte.",
-            "en": "Numad mixes short and long stays, and the site had to do the same without getting complicated. That idea of simplicity under a complex model is what I take from the project."
-          }
-        },
         "multimedia": {
           "images": [
             {
@@ -236,6 +264,116 @@
             }
           ]
         }
+      }
+    },
+    {
+      "component": "text-block",
+      "props": {
+        "variant": "quote",
+        "texts": {
+          "text": {
+            "es": "Numad mezcla estancias cortas y largas, y la web tenía que hacer lo mismo sin complicarse. Esa idea de simplicidad bajo un modelo complejo es lo que me llevo del proyecto.",
+            "ca": "Numad barreja estades curtes i llargues, i la web havia de fer el mateix sense complicar-se. Aquesta idea de simplicitat sota un model complex és el que m'emporto del projecte.",
+            "en": "Numad mixes short and long stays, and the site had to do the same without getting complicated. That idea of simplicity under a complex model is what I take from the project."
+          }
+        }
+      }
+    },
+    {
+      "component": "showcase-grid",
+      "props": {
+        "texts": {
+          "title": {
+            "es": "Más proyectos",
+            "ca": "Més projectes",
+            "en": "More projects"
+          }
+        },
+        "buttons": [
+          {
+            "page": "projects",
+            "url": "",
+            "icon": "",
+            "label": {
+              "es": "ver todos",
+              "ca": "veure'ls tots",
+              "en": "see all"
+            },
+            "link_type": "internal"
+          }
+        ],
+        "items": [
+          {
+            "texts": {
+              "title": {
+                "es": "Puro Group",
+                "ca": "Puro Group",
+                "en": "Puro Group"
+              },
+              "text": {
+                "es": "La base multi-site que comparten los hoteles de Puro Group.",
+                "ca": "La base multi-site que comparteixen els hotels de Puro Group.",
+                "en": "The multi-site base shared by Puro Group's hotels."
+              },
+              "meta": "Angular 17, multi-site"
+            },
+            "multimedia": {
+              "image": {
+                "alt": "Portada de la web de Puro Group",
+                "src": "/images/projects/puro-group/projects-puro.png",
+                "public_id": "projects-puro_eo0bsy"
+              }
+            },
+            "buttons": [
+              {
+                "page": "projects/puro-group",
+                "url": "",
+                "icon": "",
+                "label": {
+                  "es": "ver proyecto",
+                  "ca": "veure projecte",
+                  "en": "view project"
+                },
+                "link_type": "internal"
+              }
+            ]
+          },
+          {
+            "texts": {
+              "title": {
+                "es": "Lluc Llull",
+                "ca": "Lluc Llull",
+                "en": "Lluc Llull"
+              },
+              "text": {
+                "es": "Este portfolio: Angular 22, contenido en JSON y páginas prerenderizadas en tres idiomas.",
+                "ca": "Aquest portfoli: Angular 22, contingut en JSON i pàgines prerenderitzades en tres idiomes.",
+                "en": "This portfolio: Angular 22, JSON content and prerendered pages in three languages."
+              },
+              "meta": "Angular 22, SSG"
+            },
+            "multimedia": {
+              "image": {
+                "alt": "El portfolio de Lluc Llull en escritorio y en móvil",
+                "src": "/images/projects/portfoli/projects-portfoli-11-listing.webp",
+                "public_id": "projects-portfoli-11-listing_bveu5g"
+              }
+            },
+            "buttons": [
+              {
+                "page": "projects/lluc-llull",
+                "url": "",
+                "icon": "",
+                "label": {
+                  "es": "ver proyecto",
+                  "ca": "veure projecte",
+                  "en": "view project"
+                },
+                "link_type": "internal"
+              }
+            ]
+          }
+        ]
       }
     }
   ]

@@ -174,39 +174,82 @@
       }
     },
     {
-      "component": "columns-media-stacked",
+      "component": "feature-grid",
       "props": {
         "texts": {
-          "leftColumn": {
-            "es": "Las pipelines de Bitbucket también pasaron por mis manos. Revisé los pasos de build y despliegue para quitar esperas innecesarias y dejar el proceso más corto. No fue un cambio espectacular, pero se notó: menos tiempo mirando cómo compila y más margen para probar lo que acabábamos de subir.",
-            "ca": "Les pipelines de Bitbucket també van passar per les meves mans. Vaig revisar els passos de build i desplegament per treure esperes innecessàries i deixar el procés més curt. No va ser un canvi espectacular, però es va notar: menys temps mirant com compila i més marge per provar el que acabàvem de pujar.",
-            "en": "The Bitbucket pipelines went through my hands too. I reviewed the build and deploy steps to cut unnecessary waiting and shorten the process. Nothing dramatic, but it showed: less time watching a build and more room to test what we'd just pushed."
-          },
-          "rightColumn": {
-            "es": "En la parte visual trabajé con el resto del equipo en componentes reutilizables y en una maquetación que aguantara el diseño del hotel sin volverse frágil. También puse lo que suele quedar para el final: metadatos dinámicos, HTML semántico y datos estructurados. En un hotel, aparecer bien en una búsqueda de habitaciones vale más que cualquier animación.",
-            "ca": "En la part visual vaig treballar amb la resta de l'equip en components reutilitzables i en una maquetació que aguantés el disseny de l'hotel sense tornar-se fràgil. També hi vaig posar el que sol quedar per al final: metadades dinàmiques, HTML semàntic i dades estructurades. En un hotel, sortir bé en una cerca d'habitacions val més que qualsevol animació.",
-            "en": "On the visual side I worked with the rest of the team on reusable components and a layout that could hold the hotel's design without turning brittle. I also handled what usually gets left for last: dynamic metadata, semantic HTML and structured data. For a hotel, showing up properly in a room search is worth more than any animation."
+          "pretitle": {
+            "es": "Mi parte en el proyecto",
+            "ca": "La meva part al projecte",
+            "en": "My part in the project"
           }
         },
-        "multimedia": {
-          "image": {
-            "alt": "Componentes y estilos de la web de Arima Hotel",
-            "src": "/images/projects/arima/projects-arima.png",
-            "public_id": "4_io2a6g"
+        "items": [
+          {
+            "texts": {
+              "title": {
+                "es": "Una sola capa de datos",
+                "ca": "Una sola capa de dades",
+                "en": "One data layer"
+              },
+              "text": {
+                "es": "Unifiqué las peticiones a la API para que cada pantalla dejara de pedir lo mismo por su cuenta.",
+                "ca": "Vaig unificar les peticions a l'API perquè cada pantalla deixés de demanar el mateix pel seu compte.",
+                "en": "I unified the API requests so each screen stopped fetching the same data on its own."
+              },
+              "tag": "REST API"
+            }
+          },
+          {
+            "texts": {
+              "title": {
+                "es": "Despliegues más cortos",
+                "ca": "Desplegaments més curts",
+                "en": "Shorter deploys"
+              },
+              "text": {
+                "es": "Revisé los pasos de build y despliegue de las pipelines para quitar esperas. Menos tiempo mirando cómo compila y más margen para probar lo que acabábamos de subir.",
+                "ca": "Vaig revisar els passos de build i desplegament de les pipelines per treure esperes. Menys temps mirant com compila i més marge per provar el que acabàvem de pujar.",
+                "en": "I went through the pipeline build and deploy steps to cut the waiting. Less time watching it compile, more time to test what we had just shipped."
+              },
+              "tag": "Bitbucket Pipelines"
+            }
+          },
+          {
+            "texts": {
+              "title": {
+                "es": "Componentes y maquetación",
+                "ca": "Components i maquetació",
+                "en": "Components and layout"
+              },
+              "text": {
+                "es": "Con el resto del equipo, componentes reutilizables y una maquetación que aguanta el diseño del hotel sin volverse frágil.",
+                "ca": "Amb la resta de l'equip, components reutilitzables i una maquetació que aguanta el disseny de l'hotel sense tornar-se fràgil.",
+                "en": "With the rest of the team, reusable components and a layout that holds the hotel's design without turning fragile."
+              },
+              "tag": "Angular"
+            }
+          },
+          {
+            "texts": {
+              "title": {
+                "es": "SEO técnico",
+                "ca": "SEO tècnic",
+                "en": "Technical SEO"
+              },
+              "text": {
+                "es": "Metadatos dinámicos, HTML semántico y datos estructurados. En un hotel, salir bien en una búsqueda de habitaciones vale más que cualquier animación.",
+                "ca": "Metadades dinàmiques, HTML semàntic i dades estructurades. En un hotel, sortir bé en una cerca d'habitacions val més que qualsevol animació.",
+                "en": "Dynamic metadata, semantic HTML and structured data. For a hotel, showing up well in a room search is worth more than any animation."
+              },
+              "tag": "SEO"
+            }
           }
-        }
+        ]
       }
     },
     {
       "component": "mosaic-grid",
       "props": {
-        "texts": {
-          "editorialText": {
-            "es": "Arima es un buen recordatorio de que una web sostenible no va solo de colores verdes: también de no cargar de más, renderizar a tiempo y no repetir trabajo. Eso lo aprendí allí, con el equipo de Clicktotravel.",
-            "ca": "Arima és un bon recordatori que una web sostenible no va només de colors verds: també de no carregar de més, renderitzar a temps i no repetir feina. Això ho vaig aprendre allà, amb l'equip de Clicktotravel.",
-            "en": "Arima is a good reminder that a sustainable website isn't just green colours: it's also not overloading the page, rendering on time and not doing the same work twice. I learned that there, with the Clicktotravel team."
-          }
-        },
         "multimedia": {
           "images": [
             {
@@ -236,6 +279,120 @@
             }
           ]
         }
+      }
+    },
+    {
+      "component": "text-block",
+      "props": {
+        "variant": "quote",
+        "texts": {
+          "text": {
+            "es": "Arima es un buen recordatorio de que una web sostenible no va solo de colores verdes: también de no cargar de más, renderizar a tiempo y no repetir trabajo. Eso lo aprendí allí, con el equipo de Clicktotravel.",
+            "ca": "Arima és un bon recordatori que una web sostenible no va només de colors verds: també de no carregar de més, renderitzar a temps i no repetir feina. Això ho vaig aprendre allà, amb l'equip de Clicktotravel.",
+            "en": "Arima is a good reminder that a sustainable website isn't just green colours: it's also not overloading the page, rendering on time and not doing the same work twice. I learned that there, with the Clicktotravel team."
+          }
+        }
+      }
+    },
+    {
+      "component": "showcase-grid",
+      "props": {
+        "texts": {
+          "title": {
+            "es": "Más proyectos",
+            "ca": "Més projectes",
+            "en": "More projects"
+          }
+        },
+        "buttons": [
+          {
+            "page": "projects",
+            "url": "",
+            "icon": "",
+            "label": {
+              "es": "ver todos",
+              "ca": "veure'ls tots",
+              "en": "see all"
+            },
+            "link_type": "internal"
+          }
+        ],
+        "items": [
+          {
+            "texts": {
+              "title": {
+                "es": "Blanco",
+                "ca": "Blanco",
+                "en": "Blanco"
+              },
+              "text": {
+                "es": "Motor de reservas e interfaz para Blanco Hotel Formentera.",
+                "ca": "Motor de reserves i interfície per a Blanco Hotel Formentera.",
+                "en": "Booking engine and interface for Blanco Hotel Formentera."
+              },
+              "meta": {
+                "es": "Angular 17, motor de reservas",
+                "ca": "Angular 17, motor de reserves",
+                "en": "Angular 17, booking engine"
+              }
+            },
+            "multimedia": {
+              "image": {
+                "alt": "Portada de la web de Blanco Hotel Formentera",
+                "src": "/images/projects/blanco/projects-blanco.png",
+                "public_id": "projects-blanco_jeilrb"
+              }
+            },
+            "buttons": [
+              {
+                "page": "projects/blanco",
+                "url": "",
+                "icon": "",
+                "label": {
+                  "es": "ver proyecto",
+                  "ca": "veure projecte",
+                  "en": "view project"
+                },
+                "link_type": "internal"
+              }
+            ]
+          },
+          {
+            "texts": {
+              "title": {
+                "es": "Numad Studios",
+                "ca": "Numad Studios",
+                "en": "Numad Studios"
+              },
+              "text": {
+                "es": "Datos, rendimiento y despliegue para un alojamiento de estancias largas.",
+                "ca": "Dades, rendiment i desplegament per a un allotjament d'estades llargues.",
+                "en": "Data, performance and deployment for a long-stay accommodation."
+              },
+              "meta": "Angular 17, API REST"
+            },
+            "multimedia": {
+              "image": {
+                "alt": "Portada de la web de Numad Studios",
+                "src": "/images/projects/numad/projects-numad.png",
+                "public_id": "projects-numad_rsbryk"
+              }
+            },
+            "buttons": [
+              {
+                "page": "projects/numad-studios",
+                "url": "",
+                "icon": "",
+                "label": {
+                  "es": "ver proyecto",
+                  "ca": "veure projecte",
+                  "en": "view project"
+                },
+                "link_type": "internal"
+              }
+            ]
+          }
+        ]
       }
     }
   ]

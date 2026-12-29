@@ -7,9 +7,9 @@
       "en": "UI Kit | Angular component library published on npm"
     },
     "description": {
-      "es": "Una librería Angular 22 con 35 componentes documentados en Storybook, 326 tests en Vitest y publicación automática en npm. La base visual de mis proyectos.",
-      "ca": "Una llibreria Angular 22 amb 35 components documentats a Storybook, 326 tests amb Vitest i publicació automàtica a npm. La base visual dels meus projectes.",
-      "en": "An Angular 22 library with 35 components documented in Storybook, 326 Vitest tests and automated npm publishing. The visual foundation of my projects."
+      "es": "Una librería Angular 22 con 68 componentes documentados en Storybook, 470 tests en Vitest y publicación automática en npm. La base visual de mis proyectos.",
+      "ca": "Una llibreria Angular 22 amb 68 components documentats a Storybook, 470 tests amb Vitest i publicació automàtica a npm. La base visual dels meus projectes.",
+      "en": "An Angular 22 library with 68 components documented in Storybook, 470 Vitest tests and automated npm publishing. The visual foundation of my projects."
     }
   },
   "body": [
@@ -97,7 +97,7 @@
               "ca": "Paquet",
               "en": "Package"
             },
-            "value": "@lluc_llull/ui-lib · v0.37.5"
+            "value": "@lluc_llull/ui-lib · v0.43.0"
           },
           {
             "label": {
@@ -133,6 +133,68 @@
       }
     },
     {
+      "component": "bento-grid",
+      "props": {
+        "texts": {
+          "title": {
+            "es": "En cifras",
+            "ca": "En xifres",
+            "en": "By the numbers"
+          }
+        },
+        "items": [
+          {
+            "texts": {
+              "value": "68",
+              "text": {
+                "es": "componentes, de cabeceras a modales y navegación",
+                "ca": "components, de capçaleres a modals i navegació",
+                "en": "components, from headers to modals and navigation"
+              }
+            },
+            "tone": "highlight",
+            "size": "regular"
+          },
+          {
+            "texts": {
+              "value": "17",
+              "text": {
+                "es": "entry points para importar solo lo que usas",
+                "ca": "entry points per importar només el que fas servir",
+                "en": "entry points so you import only what you use"
+              }
+            },
+            "tone": "surface",
+            "size": "regular"
+          },
+          {
+            "texts": {
+              "value": "470",
+              "text": {
+                "es": "tests en Vitest",
+                "ca": "tests amb Vitest",
+                "en": "Vitest tests"
+              }
+            },
+            "tone": "dark",
+            "size": "regular"
+          },
+          {
+            "texts": {
+              "value": "95%",
+              "text": {
+                "es": "de las líneas cubiertas por tests",
+                "ca": "de les línies cobertes per tests",
+                "en": "of lines covered by tests"
+              }
+            },
+            "tone": "surface",
+            "size": "regular"
+          }
+        ]
+      }
+    },
+    {
       "component": "asymmetric-media",
       "props": {
         "multimedia": {
@@ -157,14 +219,14 @@
       "props": {
         "texts": {
           "highlightedText": {
-            "es": "35 componentes, 16 puntos de entrada y una sola forma de hacer las cosas.",
-            "ca": "35 components, 16 punts d'entrada i una sola manera de fer les coses.",
-            "en": "35 components, 16 entry points and one consistent way of doing things."
+            "es": "Un paquete dividido para que cada proyecto importe solo lo que usa.",
+            "ca": "Un paquet dividit perquè cada projecte importi només el que fa servir.",
+            "en": "A split package, so each project imports only what it uses."
           },
           "secondaryText": {
-            "es": "El paquete está dividido en entry points secundarios: content, forms, headers, footers, modals, theme, mapper, directives y utilidades. Esa separación permite importar solo lo necesario y mantener el bundle a raya. El MapperService traduce datos de un CMS a componentes tipados; el ThemeService centraliza colores y estilos. La idea es que la capa visual no se reinvente en cada proyecto.",
-            "ca": "El paquet està dividit en entry points secundaris: content, forms, headers, footers, modals, theme, mapper, directives i utilitats. Aquesta separació permet importar només el necessari i mantenir el bundle a ratlla. El MapperService tradueix dades d'un CMS a components tipats; el ThemeService centralitza colors i estils. La idea és que la capa visual no es reinventi a cada projecte.",
-            "en": "The package is split into secondary entry points: content, forms, headers, footers, modals, theme, mapper, directives and utilities. That separation lets consumers import only what they need and keeps the bundle in check. MapperService turns CMS data into typed component props; ThemeService centralises colours and styles. The point is to stop reinventing the visual layer on every project."
+            "es": "El paquete está dividido en entry points secundarios: content, forms, headers, footers, modals, feedback, navigation, theme, mapper, directives y utilidades. Esa separación permite importar solo lo necesario y mantener el bundle a raya. El MapperService traduce datos de un CMS a componentes tipados; el ThemeService centraliza colores y estilos. La idea es que la capa visual no se reinvente en cada proyecto.",
+            "ca": "El paquet està dividit en entry points secundaris: content, forms, headers, footers, modals, feedback, navigation, theme, mapper, directives i utilitats. Aquesta separació permet importar només el necessari i mantenir el bundle a ratlla. El MapperService tradueix dades d'un CMS a components tipats; el ThemeService centralitza colors i estils. La idea és que la capa visual no es reinventi a cada projecte.",
+            "en": "The package is split into secondary entry points: content, forms, headers, footers, modals, feedback, navigation, theme, mapper, directives and utilities. That separation lets consumers import only what they need and keeps the bundle in check. MapperService turns CMS data into typed component props; ThemeService centralises colours and styles. The point is to stop reinventing the visual layer on every project."
           }
         },
         "multimedia": {
@@ -186,9 +248,9 @@
             "en": "Storybook is the living documentation: every component has its own page with variants, controls and a light / dark theme switch. Forms and modals also carry interaction tests that run inside the story itself. It deploys to Vercel on every push. Publishing is automated too: push a tag, GitHub Actions runs the tests with coverage, builds with ng-packagr and publishes to npm. If the tag doesn't match the package.json version, the process stops."
           },
           "rightColumn": {
-            "es": "Hay 326 tests en Vitest y jsdom, con más del 97 % de las líneas cubiertas. El número importa menos que lo que protege: que un cambio en un formulario no rompa un footer. Prettier, Sass y pnpm completan el día a día. La librería se usa en este portfolio y en otros proyectos, así que cualquier mejora llega a todos a la vez.",
-            "ca": "Hi ha 326 tests amb Vitest i jsdom, amb més del 97 % de les línies cobertes. El número importa menys que el que protegeix: que un canvi en un formulari no trenqui un footer. Prettier, Sass i pnpm completen el dia a dia. La llibreria s'utilitza en aquest portfoli i en altres projectes, així que qualsevol millora arriba a tots alhora.",
-            "en": "There are 326 tests in Vitest and jsdom, covering more than 97% of lines. The number matters less than what it protects: a change to a form shouldn't break a footer. Prettier, Sass and pnpm fill in the day-to-day. The library is used in this portfolio and other projects, so every improvement reaches all of them at once."
+            "es": "Hay 470 tests en Vitest y jsdom, con más del 95 % de las líneas cubiertas. El número importa menos que lo que protege: que un cambio en un formulario no rompa un footer. Prettier, Sass y pnpm completan el día a día. La librería se usa en este portfolio y en otros proyectos, así que cualquier mejora llega a todos a la vez.",
+            "ca": "Hi ha 470 tests amb Vitest i jsdom, amb més del 95 % de les línies cobertes. El número importa menys que el que protegeix: que un canvi en un formulari no trenqui un footer. Prettier, Sass i pnpm completen el dia a dia. La llibreria s'utilitza en aquest portfoli i en altres projectes, així que qualsevol millora arriba a tots alhora.",
+            "en": "There are 470 tests in Vitest and jsdom, covering more than 95% of lines. The number matters less than what it protects: a change to a form shouldn't break a footer. Prettier, Sass and pnpm fill in the day-to-day. The library is used in this portfolio and other projects, so every improvement reaches all of them at once."
           }
         },
         "multimedia": {
@@ -203,13 +265,6 @@
     {
       "component": "mosaic-grid",
       "props": {
-        "texts": {
-          "editorialText": {
-            "es": "Un design system no es una colección de componentes bonitos. Es la forma de que cinco proyectos no parezcan cinco equipos distintos.",
-            "ca": "Un design system no és una col·lecció de components bonics. És la manera que cinc projectes no semblin cinc equips diferents.",
-            "en": "A design system isn't a collection of pretty components. It's how five projects stop looking like five different teams."
-          }
-        },
         "multimedia": {
           "images": [
             {
@@ -239,6 +294,116 @@
             }
           ]
         }
+      }
+    },
+    {
+      "component": "text-block",
+      "props": {
+        "variant": "quote",
+        "texts": {
+          "text": {
+            "es": "Un design system sirve para que cinco proyectos no parezcan hechos por cinco equipos distintos.",
+            "ca": "Un design system serveix perquè cinc projectes no semblin fets per cinc equips diferents.",
+            "en": "A design system is what keeps five projects from looking like the work of five different teams."
+          }
+        }
+      }
+    },
+    {
+      "component": "showcase-grid",
+      "props": {
+        "texts": {
+          "title": {
+            "es": "Más proyectos",
+            "ca": "Més projectes",
+            "en": "More projects"
+          }
+        },
+        "buttons": [
+          {
+            "page": "projects",
+            "url": "",
+            "icon": "",
+            "label": {
+              "es": "ver todos",
+              "ca": "veure'ls tots",
+              "en": "see all"
+            },
+            "link_type": "internal"
+          }
+        ],
+        "items": [
+          {
+            "texts": {
+              "title": {
+                "es": "CE Cardassar",
+                "ca": "CE Cardassar",
+                "en": "CE Cardassar"
+              },
+              "text": {
+                "es": "La web de un club de fútbol y el área privada donde prepara sus documentos.",
+                "ca": "El web d'un club de futbol i l'àrea privada on prepara els seus documents.",
+                "en": "A football club's website and the private area where it prepares its paperwork."
+              },
+              "meta": "Astro 7, Postgres"
+            },
+            "multimedia": {
+              "image": {
+                "alt": "La web del CE Cardassar en escritorio y móvil",
+                "src": "/images/projects/cardassar/projects-cardassar-15-listing.webp",
+                "public_id": "projects-cardassar-15-listing_oex95m"
+              }
+            },
+            "buttons": [
+              {
+                "page": "projects/cardassar",
+                "url": "",
+                "icon": "",
+                "label": {
+                  "es": "ver proyecto",
+                  "ca": "veure projecte",
+                  "en": "view project"
+                },
+                "link_type": "internal"
+              }
+            ]
+          },
+          {
+            "texts": {
+              "title": {
+                "es": "Arima",
+                "ca": "Arima",
+                "en": "Arima"
+              },
+              "text": {
+                "es": "Migración a SSR y una capa de datos unificada para Arima Hotel.",
+                "ca": "Migració a SSR i una capa de dades unificada per a Arima Hotel.",
+                "en": "SSR migration and a unified data layer for Arima Hotel."
+              },
+              "meta": "Angular 17, SSR"
+            },
+            "multimedia": {
+              "image": {
+                "alt": "Portada de la web de Arima Hotel",
+                "src": "/images/projects/arima/projects-arima.png",
+                "public_id": "projects-arima_pa88ax"
+              }
+            },
+            "buttons": [
+              {
+                "page": "projects/arima",
+                "url": "",
+                "icon": "",
+                "label": {
+                  "es": "ver proyecto",
+                  "ca": "veure projecte",
+                  "en": "view project"
+                },
+                "link_type": "internal"
+              }
+            ]
+          }
+        ]
       }
     }
   ]

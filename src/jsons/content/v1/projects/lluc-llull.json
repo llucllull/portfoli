@@ -115,6 +115,68 @@
       }
     },
     {
+      "component": "bento-grid",
+      "props": {
+        "texts": {
+          "title": {
+            "es": "Hecha con su propia librería",
+            "ca": "Feta amb la seva pròpia llibreria",
+            "en": "Built with its own library"
+          }
+        },
+        "items": [
+          {
+            "texts": {
+              "value": "23",
+              "text": {
+                "es": "componentes de mi librería montan todas las páginas",
+                "ca": "components de la meva llibreria munten totes les pàgines",
+                "en": "components from my own library build every page"
+              }
+            },
+            "tone": "highlight",
+            "size": "wide"
+          },
+          {
+            "texts": {
+              "value": "6",
+              "text": {
+                "es": "componentes nuevos de la versión 0.43 se estrenan en esta web",
+                "ca": "components nous de la versió 0.43 s'estrenen en aquest web",
+                "en": "new components from version 0.43 debut on this site"
+              }
+            },
+            "tone": "dark",
+            "size": "regular"
+          },
+          {
+            "texts": {
+              "value": "100%",
+              "text": {
+                "es": "de lo que ves está documentado en Storybook",
+                "ca": "del que veus està documentat a Storybook",
+                "en": "of what you see is documented in Storybook"
+              }
+            },
+            "tone": "surface",
+            "size": "regular",
+            "buttons": [
+              {
+                "label": {
+                  "es": "ver Storybook",
+                  "ca": "veure Storybook",
+                  "en": "view Storybook"
+                },
+                "icon": "arrow-up-right",
+                "url": "https://storybook.llucllull.dev",
+                "link_type": "external"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
       "component": "asymmetric-media",
       "props": {
         "multimedia": {
@@ -135,28 +197,106 @@
       }
     },
     {
-      "component": "media-intro",
+      "component": "image-scroll",
       "props": {
         "texts": {
-          "highlightedText": {
-            "es": "SSG para servir HTML listo. Signals para que la interfaz no se quede atrás.",
-            "ca": "SSG per servir HTML a punt. Signals perquè la interfície no es quedi enrere.",
-            "en": "SSG to serve ready-made HTML. Signals so the interface keeps up."
+          "title": {
+            "es": "Así se publica un cambio",
+            "ca": "Així es publica un canvi",
+            "en": "How a change goes live"
           },
-          "secondaryText": {
-            "es": "Cada una de las 36 rutas (12 páginas en tres idiomas) se prerenderiza y se sirve como HTML estático desde Vercel. El contenido vive en Cloudflare R2 y las imágenes salen de Cloudinary, con formato y calidad automáticos. En el navegador, Angular 22 funciona sin zonas: los Signals mueven el estado y la hidratación incremental activa solo lo que hace falta. El usuario ve la página antes de que el JavaScript acabe de arrancar.",
-            "ca": "Cadascuna de les 36 rutes (12 pàgines en tres idiomes) es prerenderitza i se serveix com a HTML estàtic des de Vercel. El contingut viu a Cloudflare R2 i les imatges surten de Cloudinary, amb format i qualitat automàtics. Al navegador, Angular 22 funciona sense zones: els Signals mouen l'estat i la hidratació incremental activa només el que cal. L'usuari veu la pàgina abans que el JavaScript acabi d'arrencar.",
-            "en": "Each of the 36 routes (12 pages in three languages) is prerendered and served as static HTML from Vercel. Content lives on Cloudflare R2 and images come from Cloudinary, with automatic format and quality. In the browser, Angular 22 runs zoneless: Signals drive state and incremental hydration activates only what's needed. Users see the page before JavaScript has finished booting."
+          "text": {
+            "es": "Del archivo JSON al HTML que llega al navegador, en cuatro pasos.",
+            "ca": "De l'arxiu JSON a l'HTML que arriba al navegador, en quatre passos.",
+            "en": "From the JSON file to the HTML the browser receives, in four steps."
           }
         },
-        "multimedia": {
-          "image": {
-            "alt": "Arquitectura del portfolio: JSON en Cloudflare R2, Angular 22, SSG, Vercel y Cloudinary",
-            "src": "/images/projects/portfoli/projects-portfoli-04-architecture.webp",
-            "public_id": "projects-portfoli-04-architecture_kosfsh"
+        "items": [
+          {
+            "texts": {
+              "title": {
+                "es": "El contenido es un JSON",
+                "ca": "El contingut és un JSON",
+                "en": "The content is JSON"
+              },
+              "text": {
+                "es": "Cada página es un archivo en Cloudflare R2 con sus bloques y sus textos en español, catalán e inglés. Para cambiar un texto basta con editar ese archivo.",
+                "ca": "Cada pàgina és un arxiu a Cloudflare R2 amb els seus blocs i els textos en castellà, català i anglès. Per canviar un text n'hi ha prou d'editar aquest arxiu.",
+                "en": "Each page is a file on Cloudflare R2 with its blocks and its text in Spanish, Catalan and English. Changing a line of text only takes editing that file."
+              }
+            },
+            "multimedia": {
+              "image": {
+                "src": "/images/projects/portfoli/projects-portfoli-12-scroll-json.webp",
+                "public_id": "1-projects-portfoli-12-scroll-json_i44uw6",
+                "alt": "Fragmento del JSON de una página con sus textos en tres idiomas"
+              }
+            }
+          },
+          {
+            "texts": {
+              "title": {
+                "es": "Las imágenes salen de Cloudinary",
+                "ca": "Les imatges surten de Cloudinary",
+                "en": "Images come from Cloudinary"
+              },
+              "text": {
+                "es": "El JSON solo guarda el public_id. La librería monta la URL con formato y calidad automáticos y el ancho que pide cada pantalla.",
+                "ca": "El JSON només desa el public_id. La llibreria munta la URL amb format i qualitat automàtics i l'amplada que demana cada pantalla.",
+                "en": "The JSON only stores the public_id. The library builds the URL with automatic format and quality and the width each screen asks for."
+              }
+            },
+            "multimedia": {
+              "image": {
+                "src": "/images/projects/portfoli/projects-portfoli-13-scroll-images.webp",
+                "public_id": "2-projects-portfoli-13-scroll-images_i9egky",
+                "alt": "Un public_id de Cloudinary convertido en URLs para distintos anchos"
+              }
+            }
+          },
+          {
+            "texts": {
+              "title": {
+                "es": "El build prerenderiza cada ruta",
+                "ca": "El build prerenderitza cada ruta",
+                "en": "The build prerenders every route"
+              },
+              "text": {
+                "es": "Angular 22 lee los JSON, monta cada página con los componentes de @lluc_llull/ui-lib y guarda el HTML de todas las rutas en los tres idiomas.",
+                "ca": "Angular 22 llegeix els JSON, munta cada pàgina amb els components de @lluc_llull/ui-lib i desa l'HTML de totes les rutes en els tres idiomes.",
+                "en": "Angular 22 reads the JSON, assembles each page with @lluc_llull/ui-lib components and saves the HTML for every route in all three languages."
+              }
+            },
+            "multimedia": {
+              "image": {
+                "src": "/images/projects/portfoli/projects-portfoli-14-scroll-build.webp",
+                "public_id": "3-projects-portfoli-14-scroll-build_gqokdj",
+                "alt": "Salida del build con las rutas prerenderizadas"
+              }
+            }
+          },
+          {
+            "texts": {
+              "title": {
+                "es": "Vercel sirve HTML estático",
+                "ca": "Vercel serveix HTML estàtic",
+                "en": "Vercel serves static HTML"
+              },
+              "text": {
+                "es": "La página se ve antes de que arranque el JavaScript. Después, Angular funciona sin zonas: la hidratación incremental activa solo lo que hace falta y los Signals mueven el estado.",
+                "ca": "La pàgina es veu abans que arrenqui el JavaScript. Després, Angular funciona sense zones: la hidratació incremental activa només el que cal i els Signals mouen l'estat.",
+                "en": "The page shows up before the JavaScript starts. Then Angular runs zoneless: incremental hydration wakes up only what is needed and Signals move the state."
+              }
+            },
+            "multimedia": {
+              "image": {
+                "src": "/images/projects/portfoli/projects-portfoli-15-scroll-deploy.webp",
+                "public_id": "4-projects-portfoli-15-scroll-deploy_oej5sc",
+                "alt": "La home del portfolio junto al HTML prerenderizado que la sirve"
+              }
+            }
           }
-        },
-        "direction": "left"
+        ]
       }
     },
     {
@@ -187,13 +327,6 @@
     {
       "component": "mosaic-grid",
       "props": {
-        "texts": {
-          "editorialText": {
-            "es": "Un portfolio no tiene que demostrar todo lo que sé. Tiene que dejar claro cómo trabajo.",
-            "ca": "Un portfoli no ha de demostrar tot el que sé. Ha de deixar clar com treballo.",
-            "en": "A portfolio doesn't have to prove everything I know. It has to make clear how I work."
-          }
-        },
         "multimedia": {
           "images": [
             {
@@ -223,6 +356,116 @@
             }
           ]
         }
+      }
+    },
+    {
+      "component": "text-block",
+      "props": {
+        "variant": "quote",
+        "texts": {
+          "text": {
+            "es": "Este portfolio está hecho para que se vea cómo trabajo.",
+            "ca": "Aquest portfoli està fet perquè es vegi com treballo.",
+            "en": "This portfolio is built to show how I work."
+          }
+        }
+      }
+    },
+    {
+      "component": "showcase-grid",
+      "props": {
+        "texts": {
+          "title": {
+            "es": "Más proyectos",
+            "ca": "Més projectes",
+            "en": "More projects"
+          }
+        },
+        "buttons": [
+          {
+            "page": "projects",
+            "url": "",
+            "icon": "",
+            "label": {
+              "es": "ver todos",
+              "ca": "veure'ls tots",
+              "en": "see all"
+            },
+            "link_type": "internal"
+          }
+        ],
+        "items": [
+          {
+            "texts": {
+              "title": {
+                "es": "UI Kit",
+                "ca": "UI Kit",
+                "en": "UI Kit"
+              },
+              "text": {
+                "es": "Mi librería de componentes Angular, publicada en npm y documentada en Storybook.",
+                "ca": "La meva llibreria de components Angular, publicada a npm i documentada a Storybook.",
+                "en": "My Angular component library, published on npm and documented in Storybook."
+              },
+              "meta": "Angular 22, Storybook 10"
+            },
+            "multimedia": {
+              "image": {
+                "alt": "Storybook del UI Kit en escritorio y en móvil",
+                "src": "/images/projects/ui-kit/projects-ui-kit-11-listing.webp",
+                "public_id": "projects-ui-kit-11-listing_ulc3b9"
+              }
+            },
+            "buttons": [
+              {
+                "page": "projects/ui-kit",
+                "url": "",
+                "icon": "",
+                "label": {
+                  "es": "ver proyecto",
+                  "ca": "veure projecte",
+                  "en": "view project"
+                },
+                "link_type": "internal"
+              }
+            ]
+          },
+          {
+            "texts": {
+              "title": {
+                "es": "CE Cardassar",
+                "ca": "CE Cardassar",
+                "en": "CE Cardassar"
+              },
+              "text": {
+                "es": "La web de un club de fútbol y el área privada donde prepara sus documentos.",
+                "ca": "El web d'un club de futbol i l'àrea privada on prepara els seus documents.",
+                "en": "A football club's website and the private area where it prepares its paperwork."
+              },
+              "meta": "Astro 7, Postgres"
+            },
+            "multimedia": {
+              "image": {
+                "alt": "La web del CE Cardassar en escritorio y móvil",
+                "src": "/images/projects/cardassar/projects-cardassar-15-listing.webp",
+                "public_id": "projects-cardassar-15-listing_oex95m"
+              }
+            },
+            "buttons": [
+              {
+                "page": "projects/cardassar",
+                "url": "",
+                "icon": "",
+                "label": {
+                  "es": "ver proyecto",
+                  "ca": "veure projecte",
+                  "en": "view project"
+                },
+                "link_type": "internal"
+              }
+            ]
+          }
+        ]
       }
     }
   ]

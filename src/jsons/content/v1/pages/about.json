@@ -30,7 +30,7 @@
         },
         "multimedia": {
           "images": [
-                       {
+            {
               "src": "/images/pages/about/about01.webp",
               "public_id": "about01_rup5bu",
               "alt": "About Lluc 1"
@@ -105,6 +105,119 @@
       }
     },
     {
+      "component": "timeline",
+      "props": {
+        "texts": {
+          "title": {
+            "es": "Experiencia",
+            "ca": "Experiència",
+            "en": "Experience"
+          }
+        },
+        "variant": "highlight",
+        "multimedia": {
+          "image": {
+            "src": "/images/pages/about/about03.webp",
+            "public_id": "about03_f7qzu0",
+            "alt": "About Lluc 3"
+          }
+        },
+        "items": [
+          {
+            "texts": {
+              "period": {
+                "es": "Abr 2023 - hoy",
+                "ca": "Abr 2023 - avui",
+                "en": "Apr 2023 - present"
+              },
+              "title": {
+                "es": "Angular Frontend Developer",
+                "ca": "Angular Frontend Developer",
+                "en": "Angular Frontend Developer"
+              },
+              "subtitle": {
+                "es": "Clicktotravel, Inca",
+                "ca": "Clicktotravel, Inca",
+                "en": "Clicktotravel, Inca"
+              },
+              "text": {
+                "es": "Webs de hoteles con Angular: componentes reutilizables, SSR, rendimiento y estado con RxJS y Signals. Integro motores de reserva como Witbooking, Mirai, Paraty, CoverManager y TheFork. De aquí salen Puro Group, Arima, Blanco y Numad.",
+                "ca": "Webs d'hotels amb Angular: components reutilitzables, SSR, rendiment i estat amb RxJS i Signals. Integro motors de reserva com Witbooking, Mirai, Paraty, CoverManager i TheFork. D'aquí surten Puro Group, Arima, Blanco i Numad.",
+                "en": "Hotel websites in Angular: reusable components, SSR, performance and state with RxJS and Signals. I integrate booking engines such as Witbooking, Mirai, Paraty, CoverManager and TheFork. Puro Group, Arima, Blanco and Numad come from here."
+              }
+            }
+          },
+          {
+            "texts": {
+              "period": {
+                "es": "Jul 2022 - Abr 2023",
+                "ca": "Jul 2022 - Abr 2023",
+                "en": "Jul 2022 - Apr 2023"
+              },
+              "title": {
+                "es": "Desarrollador full stack",
+                "ca": "Desenvolupador full stack",
+                "en": "Full stack developer"
+              },
+              "subtitle": {
+                "es": "Limit Tecnologies, Manacor",
+                "ca": "Limit Tecnologies, Manacor",
+                "en": "Limit Tecnologies, Manacor"
+              },
+              "text": {
+                "es": "Apps móviles en Vue.js y nuevas funciones en Laravel para la herramienta con la que varios municipios de Mallorca gestionan los datos de residuos.",
+                "ca": "Apps mòbils amb Vue.js i noves funcions amb Laravel per a l'eina amb què diversos municipis de Mallorca gestionen les dades de residus.",
+                "en": "Mobile apps in Vue.js and new Laravel features for the tool several Mallorcan towns use to manage their waste data."
+              }
+            }
+          },
+          {
+            "texts": {
+              "period": {
+                "es": "Feb 2022 - May 2022",
+                "ca": "Feb 2022 - Mai 2022",
+                "en": "Feb 2022 - May 2022"
+              },
+              "title": {
+                "es": "Desarrollador full stack",
+                "ca": "Desenvolupador full stack",
+                "en": "Full stack developer"
+              },
+              "subtitle": {
+                "es": "Patitus Web & Gràfica, Manresa",
+                "ca": "Patitus Web & Gràfica, Manresa",
+                "en": "Patitus Web & Gràfica, Manresa"
+              },
+              "text": {
+                "es": "Una demo en Angular para registrar estadísticas de pádel y mantenimiento de webs y plugins de WordPress.",
+                "ca": "Una demo amb Angular per registrar estadístiques de pàdel i manteniment de webs i plugins de WordPress.",
+                "en": "An Angular demo for tracking padel stats, plus upkeep of WordPress sites and plugins."
+              }
+            }
+          },
+          {
+            "texts": {
+              "period": {
+                "es": "2022",
+                "ca": "2022",
+                "en": "2022"
+              },
+              "title": {
+                "es": "Grado en Multimedia, Aplicaciones y Videojuegos",
+                "ca": "Grau en Multimèdia, Aplicacions i Videojocs",
+                "en": "Degree in Multimedia, Apps and Video Games"
+              },
+              "subtitle": {
+                "es": "Universitat de Vic",
+                "ca": "Universitat de Vic",
+                "en": "Universitat de Vic"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
       "component": "stacked-rows",
       "props": {
         "texts": {
@@ -171,7 +284,7 @@
         },
         "multimedia": {
           "images": [
-                       {
+            {
               "src": "/images/pages/about/about01.webp",
               "public_id": "about01_rup5bu",
               "alt": "About Lluc 1"

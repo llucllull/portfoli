@@ -174,39 +174,67 @@
       }
     },
     {
-      "component": "columns-media-stacked",
+      "component": "feature-grid",
       "props": {
         "texts": {
-          "leftColumn": {
-            "es": "En la interfaz me tocó construir y ajustar componentes interactivos: galerías, selectores, transiciones. El diseño de Blanco es muy limpio, y eso no perdona: cualquier salto o transición a destiempo se ve. Pasé bastante tiempo puliendo detalles que el usuario solo percibe cuando están mal.",
-            "ca": "A la interfície em va tocar construir i ajustar components interactius: galeries, selectors, transicions. El disseny de Blanco és molt net, i això no perdona: qualsevol salt o transició a destemps es veu. Vaig passar força temps polint detalls que l'usuari només percep quan estan malament.",
-            "en": "On the interface I built and tuned interactive components: galleries, selectors, transitions. Blanco's design is very clean, and that doesn't forgive: any mistimed jump or transition shows. I spent a fair amount of time polishing details users only notice when they're wrong."
-          },
-          "rightColumn": {
-            "es": "También ordené la capa de estilos: hojas globales y modulares, menos duplicidad y una base mobile-first de verdad. Revisar CSS heredado tiene menos glamour que montar una pantalla nueva, pero evita que el proyecto se vuelva lento de cambiar. Ahí aprendí a distinguir deuda técnica de simple desorden.",
-            "ca": "També vaig ordenar la capa d'estils: fulls globals i modulars, menys duplicitat i una base mobile-first de veritat. Revisar CSS heretat té menys glamur que muntar una pantalla nova, però evita que el projecte es torni lent de canviar. Allà vaig aprendre a distingir deute tècnic de simple desordre.",
-            "en": "I also tidied the style layer: global and modular sheets, less duplication and a genuinely mobile-first base. Cleaning up inherited CSS is less glamorous than building a new screen, but it stops the project from becoming slow to change. That's where I learned to tell technical debt from plain mess."
+          "pretitle": {
+            "es": "Mi parte en el proyecto",
+            "ca": "La meva part al projecte",
+            "en": "My part in the project"
           }
         },
-        "multimedia": {
-          "image": {
-            "alt": "Componentes y estilos de Blanco Hotel Formentera",
-            "src": "/images/projects/blanco/projects-blanco.png",
-            "public_id": "4_ckg71i"
+        "items": [
+          {
+            "texts": {
+              "title": {
+                "es": "Motor de reservas",
+                "ca": "Motor de reserves",
+                "en": "Booking engine"
+              },
+              "text": {
+                "es": "Trabajé en la comunicación con el motor, en cómo se tratan sus respuestas y en los estados intermedios que nadie mira hasta que fallan.",
+                "ca": "Vaig treballar en la comunicació amb el motor, en com es tracten les seves respostes i en els estats intermedis que ningú mira fins que fallen.",
+                "en": "I worked on talking to the engine, handling its responses and the in-between states nobody looks at until they break."
+              },
+              "tag": "Booking engine"
+            }
+          },
+          {
+            "texts": {
+              "title": {
+                "es": "Componentes interactivos",
+                "ca": "Components interactius",
+                "en": "Interactive components"
+              },
+              "text": {
+                "es": "Galerías, selectores y transiciones. El diseño de Blanco es muy limpio y cualquier salto a destiempo se nota, así que pulí detalles que solo se ven cuando están mal.",
+                "ca": "Galeries, selectors i transicions. El disseny de Blanco és molt net i qualsevol salt a destemps es nota, així que vaig polir detalls que només es veuen quan estan malament.",
+                "en": "Galleries, pickers and transitions. Blanco's design is very clean and any badly timed jump shows, so I polished details you only notice when they're wrong."
+              },
+              "tag": "Angular"
+            }
+          },
+          {
+            "texts": {
+              "title": {
+                "es": "Estilos ordenados",
+                "ca": "Estils endreçats",
+                "en": "Tidy styles"
+              },
+              "text": {
+                "es": "Hojas globales y modulares, menos duplicidad y una base mobile first de verdad, para que el proyecto no se vuelva lento de cambiar.",
+                "ca": "Fulls globals i modulars, menys duplicitat i una base mobile first de veritat, perquè el projecte no es torni lent de canviar.",
+                "en": "Global and modular stylesheets, less duplication and a real mobile-first base, so the project doesn't get slow to change."
+              },
+              "tag": "CSS architecture"
+            }
           }
-        }
+        ]
       }
     },
     {
       "component": "mosaic-grid",
       "props": {
-        "texts": {
-          "editorialText": {
-            "es": "En un hotel boutique, la web también forma parte de la estancia. Blanco me enseñó que la calma visual se consigue con bastante trabajo por debajo.",
-            "ca": "En un hotel boutique, la web també forma part de l'estada. Blanco em va ensenyar que la calma visual s'aconsegueix amb força feina per sota.",
-            "en": "For a boutique hotel, the website is part of the stay too. Blanco taught me that visual calm takes a lot of work underneath."
-          }
-        },
         "multimedia": {
           "images": [
             {
@@ -236,6 +264,116 @@
             }
           ]
         }
+      }
+    },
+    {
+      "component": "text-block",
+      "props": {
+        "variant": "quote",
+        "texts": {
+          "text": {
+            "es": "En un hotel boutique, la web también forma parte de la estancia. Blanco me enseñó que la calma visual se consigue con bastante trabajo por debajo.",
+            "ca": "En un hotel boutique, la web també forma part de l'estada. Blanco em va ensenyar que la calma visual s'aconsegueix amb força feina per sota.",
+            "en": "For a boutique hotel, the website is part of the stay too. Blanco taught me that visual calm takes a lot of work underneath."
+          }
+        }
+      }
+    },
+    {
+      "component": "showcase-grid",
+      "props": {
+        "texts": {
+          "title": {
+            "es": "Más proyectos",
+            "ca": "Més projectes",
+            "en": "More projects"
+          }
+        },
+        "buttons": [
+          {
+            "page": "projects",
+            "url": "",
+            "icon": "",
+            "label": {
+              "es": "ver todos",
+              "ca": "veure'ls tots",
+              "en": "see all"
+            },
+            "link_type": "internal"
+          }
+        ],
+        "items": [
+          {
+            "texts": {
+              "title": {
+                "es": "Numad Studios",
+                "ca": "Numad Studios",
+                "en": "Numad Studios"
+              },
+              "text": {
+                "es": "Datos, rendimiento y despliegue para un alojamiento de estancias largas.",
+                "ca": "Dades, rendiment i desplegament per a un allotjament d'estades llargues.",
+                "en": "Data, performance and deployment for a long-stay accommodation."
+              },
+              "meta": "Angular 17, API REST"
+            },
+            "multimedia": {
+              "image": {
+                "alt": "Portada de la web de Numad Studios",
+                "src": "/images/projects/numad/projects-numad.png",
+                "public_id": "projects-numad_rsbryk"
+              }
+            },
+            "buttons": [
+              {
+                "page": "projects/numad-studios",
+                "url": "",
+                "icon": "",
+                "label": {
+                  "es": "ver proyecto",
+                  "ca": "veure projecte",
+                  "en": "view project"
+                },
+                "link_type": "internal"
+              }
+            ]
+          },
+          {
+            "texts": {
+              "title": {
+                "es": "Puro Group",
+                "ca": "Puro Group",
+                "en": "Puro Group"
+              },
+              "text": {
+                "es": "La base multi-site que comparten los hoteles de Puro Group.",
+                "ca": "La base multi-site que comparteixen els hotels de Puro Group.",
+                "en": "The multi-site base shared by Puro Group's hotels."
+              },
+              "meta": "Angular 17, multi-site"
+            },
+            "multimedia": {
+              "image": {
+                "alt": "Portada de la web de Puro Group",
+                "src": "/images/projects/puro-group/projects-puro.png",
+                "public_id": "projects-puro_eo0bsy"
+              }
+            },
+            "buttons": [
+              {
+                "page": "projects/puro-group",
+                "url": "",
+                "icon": "",
+                "label": {
+                  "es": "ver proyecto",
+                  "ca": "veure projecte",
+                  "en": "view project"
+                },
+                "link_type": "internal"
+              }
+            ]
+          }
+        ]
       }
     }
   ]

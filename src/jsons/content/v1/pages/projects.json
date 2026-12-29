@@ -121,9 +121,9 @@
               "en": "UI Kit"
             },
             "description": {
-              "es": "Una librería Angular publicada en npm con 35 componentes y 16 entry points. Nació para dejar de repetir cabeceras, footers y formularios en cada proyecto. Todo está documentado en Storybook, con 326 tests en Vitest y publicación automática desde GitHub Actions.",
-              "ca": "Una llibreria Angular publicada a npm amb 35 components i 16 entry points. Va néixer per deixar de repetir capçaleres, footers i formularis a cada projecte. Tot està documentat a Storybook, amb 326 tests amb Vitest i publicació automàtica des de GitHub Actions.",
-              "en": "An Angular library published on npm with 35 components and 16 entry points. It started as a way to stop rebuilding headers, footers and forms on every project. Everything is documented in Storybook, with 326 Vitest tests and automated publishing from GitHub Actions."
+              "es": "Una librería Angular publicada en npm con 68 componentes y 17 entry points. Nació para dejar de repetir cabeceras, footers y formularios en cada proyecto. Todo está documentado en Storybook, con 470 tests en Vitest y publicación automática desde GitHub Actions.",
+              "ca": "Una llibreria Angular publicada a npm amb 68 components i 17 entry points. Va néixer per deixar de repetir capçaleres, footers i formularis a cada projecte. Tot està documentat a Storybook, amb 470 tests amb Vitest i publicació automàtica des de GitHub Actions.",
+              "en": "An Angular library published on npm with 68 components and 17 entry points. It started as a way to stop rebuilding headers, footers and forms on every project. Everything is documented in Storybook, with 470 Vitest tests and automated publishing from GitHub Actions."
             },
             "tags": [
               "Angular 22",

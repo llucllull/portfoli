@@ -182,39 +182,67 @@
       }
     },
     {
-      "component": "columns-media-stacked",
+      "component": "feature-grid",
       "props": {
         "texts": {
-          "leftColumn": {
-            "es": "Rendimiento fue otra parte importante. Revisé la carga diferida de imágenes, el peso del bundle y los tiempos de respuesta. No se trata de sacar un 100 en una auditoría, sino de que la web no se sienta pesada en un móvil con mala cobertura, que es como la va a usar media clientela.",
-            "ca": "Rendiment va ser una altra part important. Vaig revisar la càrrega diferida d'imatges, el pes del bundle i els temps de resposta. No es tracta de treure un 100 en una auditoria, sinó que la web no es noti pesada en un mòbil amb mala cobertura, que és com la farà servir mitja clientela.",
-            "en": "Performance was another big part. I reviewed lazy image loading, bundle weight and response times. It's not about scoring 100 in an audit, but making sure the site doesn't feel heavy on a phone with poor signal, which is how half the audience will use it."
-          },
-          "rightColumn": {
-            "es": "En la interfaz trabajé en componentes interactivos y en la capa de estilos globales con Angular, buscando que el lujo de la marca no se rompiera al cambiar de dispositivo. Mantener la consistencia entre varias webs es más difícil de lo que parece: cada detalle que se duplica acaba divergiendo.",
-            "ca": "A la interfície vaig treballar en components interactius i en la capa d'estils globals amb Angular, buscant que el luxe de la marca no es trenqués en canviar de dispositiu. Mantenir la consistència entre diverses webs és més difícil del que sembla: cada detall que es duplica acaba divergint.",
-            "en": "On the interface I worked on interactive components and the global style layer with Angular, making sure the brand's luxury didn't break when the device changed. Keeping consistency across several sites is harder than it looks: every duplicated detail eventually drifts."
+          "pretitle": {
+            "es": "Mi parte en el proyecto",
+            "ca": "La meva part al projecte",
+            "en": "My part in the project"
           }
         },
-        "multimedia": {
-          "image": {
-            "alt": "Componentes y estilos de Puro Group",
-            "src": "/images/projects/puro-group/projects-puro.png",
-            "public_id": "9_of150j"
+        "items": [
+          {
+            "texts": {
+              "title": {
+                "es": "Una base para varias marcas",
+                "ca": "Una base per a diverses marques",
+                "en": "One base, several brands"
+              },
+              "text": {
+                "es": "Enrutamiento dinámico y una base común, para que añadir un establecimiento no signifique rehacer la aplicación.",
+                "ca": "Enrutament dinàmic i una base comuna, perquè afegir un establiment no signifiqui refer l'aplicació.",
+                "en": "Dynamic routing and a shared base, so adding a property doesn't mean rebuilding the app."
+              },
+              "tag": "Multi-site"
+            }
+          },
+          {
+            "texts": {
+              "title": {
+                "es": "Rendimiento",
+                "ca": "Rendiment",
+                "en": "Performance"
+              },
+              "text": {
+                "es": "Carga diferida de imágenes, peso del bundle y tiempos de respuesta. La meta era que la web no pesara en un móvil con mala cobertura, no sacar un 100 en una auditoría.",
+                "ca": "Càrrega diferida d'imatges, pes del bundle i temps de resposta. L'objectiu era que el web no pesàs en un mòbil amb mala cobertura, no treure un 100 en una auditoria.",
+                "en": "Lazy-loaded images, bundle size and response times. The goal was a site that doesn't feel heavy on a phone with bad signal, not a perfect audit score."
+              },
+              "tag": "Performance"
+            }
+          },
+          {
+            "texts": {
+              "title": {
+                "es": "Interfaz y estilos globales",
+                "ca": "Interfície i estils globals",
+                "en": "Interface and global styles"
+              },
+              "text": {
+                "es": "Componentes interactivos y estilos globales que mantienen el aire de la marca en cualquier dispositivo. Entre varias webs, cada detalle duplicado acaba divergiendo.",
+                "ca": "Components interactius i estils globals que mantenen l'aire de la marca a qualsevol dispositiu. Entre diversos webs, cada detall duplicat acaba divergint.",
+                "en": "Interactive components and global styles that keep the brand's feel on any device. Across several sites, every duplicated detail ends up drifting apart."
+              },
+              "tag": "Angular"
+            }
           }
-        }
+        ]
       }
     },
     {
       "component": "mosaic-grid",
       "props": {
-        "texts": {
-          "editorialText": {
-            "es": "Puro Group me dejó una lección bastante práctica: escalar no es añadir páginas, es evitar que cada página nueva invente su propia forma de hacer lo mismo.",
-            "ca": "Puro Group em va deixar una lliçó força pràctica: escalar no és afegir pàgines, és evitar que cada pàgina nova inventi la seva pròpia manera de fer el mateix.",
-            "en": "Puro Group left me with a practical lesson: scaling isn't adding pages, it's stopping each new page from inventing its own way of doing the same thing."
-          }
-        },
         "multimedia": {
           "images": [
             {
@@ -244,6 +272,116 @@
             }
           ]
         }
+      }
+    },
+    {
+      "component": "text-block",
+      "props": {
+        "variant": "quote",
+        "texts": {
+          "text": {
+            "es": "Puro Group me dejó una lección bastante práctica: escalar consiste en que cada página nueva reutilice lo que ya funciona.",
+            "ca": "Puro Group em va deixar una lliçó prou pràctica: escalar consisteix que cada pàgina nova reutilitzi el que ja funciona.",
+            "en": "Puro Group left me with a practical lesson: scaling means every new page reuses what already works."
+          }
+        }
+      }
+    },
+    {
+      "component": "showcase-grid",
+      "props": {
+        "texts": {
+          "title": {
+            "es": "Más proyectos",
+            "ca": "Més projectes",
+            "en": "More projects"
+          }
+        },
+        "buttons": [
+          {
+            "page": "projects",
+            "url": "",
+            "icon": "",
+            "label": {
+              "es": "ver todos",
+              "ca": "veure'ls tots",
+              "en": "see all"
+            },
+            "link_type": "internal"
+          }
+        ],
+        "items": [
+          {
+            "texts": {
+              "title": {
+                "es": "Lluc Llull",
+                "ca": "Lluc Llull",
+                "en": "Lluc Llull"
+              },
+              "text": {
+                "es": "Este portfolio: Angular 22, contenido en JSON y páginas prerenderizadas en tres idiomas.",
+                "ca": "Aquest portfoli: Angular 22, contingut en JSON i pàgines prerenderitzades en tres idiomes.",
+                "en": "This portfolio: Angular 22, JSON content and prerendered pages in three languages."
+              },
+              "meta": "Angular 22, SSG"
+            },
+            "multimedia": {
+              "image": {
+                "alt": "El portfolio de Lluc Llull en escritorio y en móvil",
+                "src": "/images/projects/portfoli/projects-portfoli-11-listing.webp",
+                "public_id": "projects-portfoli-11-listing_bveu5g"
+              }
+            },
+            "buttons": [
+              {
+                "page": "projects/lluc-llull",
+                "url": "",
+                "icon": "",
+                "label": {
+                  "es": "ver proyecto",
+                  "ca": "veure projecte",
+                  "en": "view project"
+                },
+                "link_type": "internal"
+              }
+            ]
+          },
+          {
+            "texts": {
+              "title": {
+                "es": "UI Kit",
+                "ca": "UI Kit",
+                "en": "UI Kit"
+              },
+              "text": {
+                "es": "Mi librería de componentes Angular, publicada en npm y documentada en Storybook.",
+                "ca": "La meva llibreria de components Angular, publicada a npm i documentada a Storybook.",
+                "en": "My Angular component library, published on npm and documented in Storybook."
+              },
+              "meta": "Angular 22, Storybook 10"
+            },
+            "multimedia": {
+              "image": {
+                "alt": "Storybook del UI Kit en escritorio y en móvil",
+                "src": "/images/projects/ui-kit/projects-ui-kit-11-listing.webp",
+                "public_id": "projects-ui-kit-11-listing_ulc3b9"
+              }
+            },
+            "buttons": [
+              {
+                "page": "projects/ui-kit",
+                "url": "",
+                "icon": "",
+                "label": {
+                  "es": "ver proyecto",
+                  "ca": "veure projecte",
+                  "en": "view project"
+                },
+                "link_type": "internal"
+              }
+            ]
+          }
+        ]
       }
     }
   ]
